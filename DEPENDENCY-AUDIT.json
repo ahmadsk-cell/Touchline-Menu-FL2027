@@ -777,12 +777,6 @@
       "sha256": "8663da39e4b899db57e528dfc49a1239ba586c1a84457b256c6a65bf1d3df862"
     },
     {
-      "path": "eng/string/all.str",
-      "source_pack": "SP Football Life 2027 dt20_eng_x64.cpk",
-      "sha256": "d88738c8a6bb711d772211ab9a041f452a6f0945f392924695f2b6d97f5dfa4c",
-      "revision": "2.0.0: current FL 2027 text table; only Choose Squad Type spelling corrected"
-    },
-    {
       "path": "movie/intro/FL2027.usm",
       "source_pack": "TouchlinePrologue2",
       "sha256": "7dcfb1becbd6220e4cc49028e45862a24cc424a8e6955de6bc1967076c2a771d"

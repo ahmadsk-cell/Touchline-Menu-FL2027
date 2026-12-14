@@ -1,120 +1,42 @@
 {
-  "version": "2.2.5",
-  "target_game": "SP Football Life 2027",
-  "date": "2026-11-20",
-  "source_release": "Touchline Menu FL 2027 2.2.3 and Touchline career dashboard companion preview 1.2.34",
-  "executable": {
-    "file_version": "27.0.0.0",
-    "installed_game_version": "27.1.0",
-    "sha256": "327c6df6c485f4993111f3dbb84315b49447aba5b120caf4267d7a0324983454",
-    "palette_signature": "101010ffffffffff004493ff",
-    "palette_signature_matches": 1,
-    "palette_rva": "0x34c08d0",
-    "startup_movie": "movie/intro/FL2027.usm"
-  },
-  "native_assets": {
-    "title_layout_byte_identical_to_fl2026": true,
-    "title_layout_sha256": "e2321ea64cd659b5641f58d695d823eba23ca10151175e74304a8d4f7e7d266f",
-    "theme_assets_retained_from_source_release": 153,
-    "intro_renamed_without_reencoding": true,
-    "external_menu_pack_required": false
-  },
-  "installer_tests": {
-    "passed": 9,
-    "backup_folder_creation_failure_reports_path_before_install": true,
-    "stock_palette_conflict_disabled_and_restored": true,
-    "unsupported_executable_rejected_before_target_writes": true,
-    "backup_and_uninstall_verified": true,
-    "corrupt_payload_rejected": true,
-    "dashboard_preview_upgraded_and_restored": true
-  },
-  "color_runtime_test": {
-    "engine": "LuaJIT 2.1",
-    "mock_memory_only": true,
-    "palette_init_and_reload_exact": true
-  },
-  "in_game": {
-    "status": "subset_verified",
-    "screens_checked": [
-      "Title screen: full-screen alignment",
-      "Portrait main menu",
-      "Master League load list",
-      "Information background and loading dialog",
-      "Master League Game Plan screen"
-    ],
-    "color_module_initialized_in_live_fl2027": true,
-    "palette_patch_completed": true,
-    "final_english_table_validation": "All 16479 records parsed; 16478 unchanged from native FL 2027; one spelling correction",
-    "intro_movie_playback": "Not fully observed; filename verified against executable and CPK",
-    "startup_note": "Launch through the normal FL 2027 shortcut with Sider active.",
-    "final_normal_launcher_startup_verified": true,
-    "final_native_version_label": "Game Version: 1.0",
-    "title_screenshot": "docs/images/title-fl2027.png"
-  },
-  "limitations": [
-    "Additional menu servers and competition-specific themes need their own compatibility checks.",
-    "The full set of competition screens and career actions is not exhaustively exercised."
+  "version": "3.0.0",
+  "base": "Touchline-Menu-FL2027-v2.2.5.zip",
+  "base_sha256": "4f084fc003553ee17f6e70d9565676db3ecb9814aafb5b40ca0fd5e5b0eb6732",
+  "language": "en",
+  "retired": [
+    "livecpk/TouchlinePrologue2/eng/string/all.str"
   ],
-  "legacy_asset_validation": "docs/FL2026-VERIFICATION.json",
-  "english_strings": {
-    "source": "FL 2027 dt20_eng_x64.cpk: eng/string/all.str",
-    "source_sha256": "7df95009963102bb3285bbe234d84e3acb045b6d0891c57eb7f0a24e00ebbd24",
-    "output_sha256": "d88738c8a6bb711d772211ab9a041f452a6f0945f392924695f2b6d97f5dfa4c",
-    "records_preserved": 16478,
-    "records_changed": 1,
-    "change": "Choose Sqad Type -> Choose Squad Type",
-    "all_other_records_byte_exact": true
-  },
-  "dashboard": {
-    "version": "1.2.34",
-    "sider_version_tested": "7.3.3",
-    "mock_runtime_executable_reads": 112,
-    "master_league_time_advance": "Emulated Play Match with match-day action enabled, disabled or absent, including an unavailable Next action and a rejected native transition",
-    "master_league_transfer_deadline": "Emulated the native countdown route with Play Match available and unavailable, a rejected transition, and normal match and Next routes when the countdown was unavailable",
-    "live_checks": [
-      "FC Lorient Master League dashboard and Yoann Gourcuff name with crown",
-      "Play Match opened Transfer Deadline Day in a 31 August Palermo career and the player confirmed they could continue on dashboard 1.2.33",
-      "Play Match advanced the paused FC Lorient career from 16 March to 21 March on dashboard 1.2.30",
-      "My Team Info, Manager's Office, Database and System dropdowns aligned under their tabs",
-      "Play Match, Skip Match, Coach Mode and Favourite Players shortcut on prior dashboard builds",
-      "Stock Become a Legend navigation and subsequent Master League entry on dashboard 1.2.21"
-    ],
-    "screenshot": "docs/images/master-league-dashboard.jpg (2.2.3 layout)",
-    "master_league_season_rollover": "Emulated Go to Next Season when available, with match, deadline and ordinary Next routes also checked.",
-    "companion_tile": "Live local preview confirmed that the Touchline app opens and FL 2027 stays responsive."
-  },
-  "become_a_legend": {
-    "header_contrast_fix": {
-      "editions": ["en", "es", "fr", "ar", "it", "pt-br", "ru", "id", "tr"],
-      "asset_checks": "Both club-color states use white labels, and the focus timeline and unread markers use gold.",
-      "simulated_sider_routing": "Passed for every dashboard edition.",
-      "live_check": "Pending for the 2.2.5 dashboard header."
+  "changed_payload": [
+    "modules/TouchlineMLDashboard.lua",
+    "modules/TouchlineMLDashboard/modeMainMenuBAL.bin",
+    "modules/TouchlineMLDashboard/modeMainMenuFl.bin"
+  ],
+  "simulated_Sider_routing": "passed in both load orders",
+  "guard_checks": "passed",
+  "sampled_contrast": {
+    "master": {
+      "tabs": 6.83,
+      "active tab": 6.49,
+      "unread": 6.55,
+      "play": 8.02,
+      "fixture": 8.97,
+      "calendar": 6.07,
+      "tables": 6.06,
+      "transfer": 5.96,
+      "status": 6.01,
+      "headings": 5.04
     },
-    "asset_and_emulated_routes": "passed",
-    "in_game_rendering": "Dashboard 1.2.29 loaded successfully in FL 2027",
-    "verified_native_routes": [
-      "My Data",
-      "Career Records",
-      "Next Match",
-      "Skip Match",
-      "Top Transfer",
-      "Schedule"
-    ],
-    "verified_mode_switches": [
-      "BAL to Master League",
-      "Master League to BAL",
-      "Career to main menu"
-    ],
-    "live_activation": "Logged BAL controls mounted and visual asset applied after switching from Master League",
-    "live_shortcut_walkthrough": "My Data, Career Records, Top Transfer and Schedule were verified in the BAL save",
-    "skip_match_focus": "Directional routes tested in emulation and Standings-style focus pulse confirmed in game",
-    "time_advance": "Emulated Next Match with the match-day action enabled, disabled or absent, including an unavailable Next action and a rejected native transition. Verified the explicit Skip Match action with its own availability check.",
-    "live_time_advance": "Next Match advanced a BAL save on a day without a fixture on dashboard 1.2.32",
-    "screenshot": "docs/images/become-a-legend-dashboard.jpg (2.2.3 layout)",
-    "companion_tile": "Placement, launcher dispatch and controller routes passed in emulation."
+    "legend": {
+      "tabs": 8.12,
+      "active tab": 5.8,
+      "unread": 6.34,
+      "match actions": 6.6,
+      "journal and news": 6.77,
+      "schedule": 10.7,
+      "standings": 11.98,
+      "followers": 11.71,
+      "transfer": 7.05
+    }
   },
-  "localized_previews": {
-    "es": "Dashboard assets, localized labels and routing passed in emulation.",
-    "fr": "Dashboard assets, localized labels and routing passed in emulation."
-  }
+  "live_game_rendering": "pending"
 }

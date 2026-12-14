@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2.2.5",
+  "version": "3.0.0",
   "files": [
     {
       "path": "livecpk/TouchlinePrologue2/common/menu/credit_tex/creditLogo_degidelic.bin",
@@ -768,11 +768,6 @@
       "size": 85174
     },
     {
-      "path": "livecpk/TouchlinePrologue2/eng/string/all.str",
-      "sha256": "d88738c8a6bb711d772211ab9a041f452a6f0945f392924695f2b6d97f5dfa4c",
-      "size": 474790
-    },
-    {
       "path": "livecpk/TouchlinePrologue2/movie/intro/FL2027.usm",
       "sha256": "7dcfb1becbd6220e4cc49028e45862a24cc424a8e6955de6bc1967076c2a771d",
       "size": 16094560
@@ -794,8 +789,8 @@
     },
     {
       "path": "modules/TouchlineMLDashboard.lua",
-      "sha256": "29dc22b9f1234d1f1f60b82ba2b1aa5c0b4db061762983a63c52bdb914e226a3",
-      "size": 175549
+      "sha256": "b213ffa3539cc36f77705e7588217b126c2cd465451eb3b086a2c4970a9331e7",
+      "size": 184485
     },
     {
       "path": "modules/TouchlineMLDashboard/MLMainManu.json",
@@ -814,13 +809,13 @@
     },
     {
       "path": "modules/TouchlineMLDashboard/modeMainMenuBAL.bin",
-      "sha256": "2bb0b88fdc8035466c5f7172a557a7f630a26f03605cfe76aac22c7dd2e9ef3a",
-      "size": 530295
+      "sha256": "f6961bf229a18665dbebb243e7be51eca6656e80df3adc6f2321b4601dc1ca35",
+      "size": 945240
     },
     {
       "path": "modules/TouchlineMLDashboard/modeMainMenuFl.bin",
-      "sha256": "1140831908d599dfbe0800bff512933ffc3e8ce3fdc266370ab3e38d0f77e5b5",
-      "size": 568898
+      "sha256": "0535e245fbf1e9bb6766dbf9eda7c8c6879fa934f832fc3c1e79987d8c2208bd",
+      "size": 1228740
     }
   ],
   "retired": [
@@ -828,6 +823,15 @@
       "path": "livecpk/TouchlinePrologue2/common/menu/parts/teamPower.bin",
       "known_sha256": [
         "b7c852bb76e48eb33511989fd229daa181bc28935dcb7045bd187cfc49011cea"
+      ]
+    },
+    {
+      "path": "livecpk/TouchlinePrologue2/eng/string/all.str",
+      "known_sha256": [
+        "87c0451df0fd647a8447fc0d3b19806165c0f074771142201947827f99b09d39",
+        "93f58557dc19bff5f3cdc80511d580b2ab5becb02355088cea2ff67b90f4c72c",
+        "be1e6e4e195e800fd375f89214833ad65dd6d079e70527f5a1d4c5ead02a1e74",
+        "d88738c8a6bb711d772211ab9a041f452a6f0945f392924695f2b6d97f5dfa4c"
       ]
     }
   ],

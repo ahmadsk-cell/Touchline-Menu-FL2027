@@ -133,9 +133,6 @@ if args.locale:
         'modules/TouchlineMLDashboard/modeMainMenuBAL.bin',
     )
     localized = {name: (locale_root/Path(name).name).read_bytes() for name in names}
-    if args.locale == 'id':
-        overrides = json.loads((locale_root/'english-labels.json').read_text(encoding='utf-8'))
-        localized[english_strings] = localized_strings((ROOT/english_strings).read_bytes(), overrides)
     for entry in manifest['files']:
         data = localized.get(entry['path'])
         if data is not None:
@@ -153,7 +150,10 @@ out=dist/f"Touchline-Menu-FL2027-v{manifest['version']}.zip"
 if args.classic:
     out=out.with_name(f'{out.stem}-classic-midnight-preview.zip')
     translated = classic_strings((ROOT/english_strings).read_bytes())
-    entry = next(item for item in manifest['files'] if item['path']==english_strings)
+    manifest['retired']=[e for e in manifest['retired'] if e['path']!=english_strings]
+    files.append(ROOT/english_strings)
+    entry={'path':english_strings}
+    manifest['files'].append(entry)
     entry.update(sha256=hashlib.sha256(translated).hexdigest(),size=len(translated))
 elif args.locale:
     out=out.with_name(f'{out.stem}-{args.locale}-preview.zip')

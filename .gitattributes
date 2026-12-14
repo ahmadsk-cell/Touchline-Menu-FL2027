@@ -14,3 +14,4 @@ modules/TouchlineMLDashboard.lua -text
 *.json text eol=lf
 modules/TouchlineMLDashboard/*.json -text !eol
 *.svg text eol=lf
+locales/*/TouchlineMLDashboard.lua -text

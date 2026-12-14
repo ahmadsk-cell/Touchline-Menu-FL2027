@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.0
+
+New Master League and Become a Legend artwork and match layout. Directional navigation remembers the originating tab. Includes expanded career table support.
+
 ## 2.2.5 — FL 2027
 
 - Fixed black Become a Legend tab labels on light club colors. Tabs use white text and the focused tab turns gold in every dashboard language pack.
