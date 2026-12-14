@@ -1,10 +1,12 @@
-# Touchline Menu for FL 2027 · v3.0.0
+# Touchline Menu for FL 2027 · v3.0.1
+
+Master League's Play Match button now checks Transfer Deadline Day, Go to Next Season, Play Match and Advance in that order. This handles a season transition even when the game also offers a match. Skip Match and Coach Mode keep their own actions.
 
 The two career menus use the game's own club tint for accents. Dark panels keep white and gold labels readable even with pale team colors. The right-hand buttons open Touchline and Prologue respectively when those apps are installed. The rest of the game uses the v2.2.5 theme.
 
-The game supplies its own version label and native text table. This also preserves updated game text. The career dashboards passed simulated navigation checks. The English dashboards were tested in FL26. FL27 and localized rendering were checked offline only.
+The game supplies its own version label and native text table. This also preserves updated game text. The career dashboards passed simulated navigation checks. Play Match priority was tested offline. Live save testing is pending. FL27 and localized rendering were checked offline only.
 
-[Download v3.0.0](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/tag/v3.0.0) | [Classic Midnight 2.2.5](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v2.2.5/Touchline-Menu-FL2027-v2.2.5-classic-midnight-preview.zip) | [Credits](CREDITS.md)
+[Download v3.0.1](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/tag/v3.0.1) | [Classic Midnight 2.2.5](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v2.2.5/Touchline-Menu-FL2027-v2.2.5-classic-midnight-preview.zip) | [Credits](CREDITS.md)
 
 Choose one package. The unsuffixed ZIP is English. Localized previews cover Spanish, French, Arabic, Italian, Brazilian Portuguese, Russian, Indonesian and Turkish.
 
@@ -28,7 +30,7 @@ Touchline and Prologue gameplay and story systems are separate projects. No exte
 ## Installation
 
 1. Close Football Life and Sider.
-2. Extract the complete v3.0.0 ZIP for your language. For a localized preview, select the matching in-game text language. For **Bahasa Indonesia**, select **English**. That preview translates the Touchline screens and selected stock menu labels. Other game text remains English. The Arabic, Russian, and Turkish previews use the game's original text fonts.
+2. Extract the complete v3.0.1 ZIP for your language. For a localized preview, select the matching in-game text language. For **Bahasa Indonesia**, select **English**. That preview translates the Touchline screens and selected stock menu labels. Other game text remains English. The Arabic, Russian, and Turkish previews use the game's original text fonts.
 3. Double-click **Install.cmd** and enter the full path to your **SiderAddons** folder, the folder containing `sider.ini`.
 4. Start Sider and Football Life again.
 

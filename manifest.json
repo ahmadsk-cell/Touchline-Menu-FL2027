@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "3.0.0",
+  "version": "3.0.1",
   "files": [
     {
       "path": "livecpk/TouchlinePrologue2/common/menu/credit_tex/creditLogo_degidelic.bin",
@@ -789,7 +789,7 @@
     },
     {
       "path": "modules/TouchlineMLDashboard.lua",
-      "sha256": "b213ffa3539cc36f77705e7588217b126c2cd465451eb3b086a2c4970a9331e7",
+      "sha256": "142c91b3b62bba9da79cdca7052de5ea9a5562cae38385fb441f3258d9b681f0",
       "size": 184485
     },
     {

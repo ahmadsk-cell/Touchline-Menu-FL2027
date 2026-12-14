@@ -1,15 +1,13 @@
 {
-  "version": "3.0.0",
-  "base": "Touchline-Menu-FL2027-v2.2.5.zip",
-  "base_sha256": "4f084fc003553ee17f6e70d9565676db3ecb9814aafb5b40ca0fd5e5b0eb6732",
+  "version": "3.0.1",
+  "base": "Touchline-Menu-FL2027-v3.0.0.zip",
+  "base_sha256": "06dbb788a2ed1684e9636ad759ca3bfdc729c531d48388026b4b460d6ae3d587",
   "language": "en",
   "retired": [
     "livecpk/TouchlinePrologue2/eng/string/all.str"
   ],
   "changed_payload": [
-    "modules/TouchlineMLDashboard.lua",
-    "modules/TouchlineMLDashboard/modeMainMenuBAL.bin",
-    "modules/TouchlineMLDashboard/modeMainMenuFl.bin"
+    "modules/TouchlineMLDashboard.lua"
   ],
   "simulated_Sider_routing": "passed in both load orders",
   "guard_checks": "passed",
@@ -38,5 +36,6 @@
       "transfer": 7.05
     }
   },
-  "live_game_rendering": "pending"
+  "live_game_rendering": "pending",
+  "play_match": "16 action combinations, both career load orders with and without Mod Studio 0.5.0 (offline)"
 }
