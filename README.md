@@ -30,6 +30,18 @@ Captured in FL27 at 1920 × 1080. Select a screenshot to see it at full size.
 
 [![CE Sabadell FC career news, standings, fixtures and followers in Become a Legend](docs/images/v310-classic-become-a-legend.png)](docs/images/v310-classic-become-a-legend.png)
 
+## Dashboard layouts
+
+The Real Betis screenshot shows Dashboard v3.1.0 running in FL26. The Dijon image is an earlier preview of the Become a Legend layout.
+
+### Master League · Real Betis
+
+[![Master League Dashboard showing match controls, schedule, standings, top scorers and the Touchline shortcut](docs/images/v310-dashboard-master-league.png)](docs/images/v310-dashboard-master-league.png)
+
+### Become a Legend · Dijon FCO (preview)
+
+[![Become a Legend Dashboard showing player information, standings, schedule and the Prologue shortcut](docs/images/dashboard-dijon-preview.png)](docs/images/dashboard-dijon-preview.png)
+
 ## Shared artwork
 
 | The Gaffer · Title screen | Side Rail · Main menu |
