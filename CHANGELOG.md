@@ -1,3 +1,7 @@
+# 3.1.0
+
+The Gaffer title screen, cinematic Side Rail, dark translucent rows, champagne selection, a short career focus sweep, single career footer and optional palette-free installer.
+
 # Changelog
 
 ## 3.0.1

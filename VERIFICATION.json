@@ -1,41 +1,7 @@
 {
-  "version": "3.0.1",
-  "base": "Touchline-Menu-FL2027-v3.0.0.zip",
-  "base_sha256": "06dbb788a2ed1684e9636ad759ca3bfdc729c531d48388026b4b460d6ae3d587",
+  "version": "3.1.0",
   "language": "en",
-  "retired": [
-    "livecpk/TouchlinePrologue2/eng/string/all.str"
-  ],
-  "changed_payload": [
-    "modules/TouchlineMLDashboard.lua"
-  ],
-  "simulated_Sider_routing": "passed in both load orders",
-  "guard_checks": "passed",
-  "sampled_contrast": {
-    "master": {
-      "tabs": 6.83,
-      "active tab": 6.49,
-      "unread": 6.55,
-      "play": 8.02,
-      "fixture": 8.97,
-      "calendar": 6.07,
-      "tables": 6.06,
-      "transfer": 5.96,
-      "status": 6.01,
-      "headings": 5.04
-    },
-    "legend": {
-      "tabs": 8.12,
-      "active tab": 5.8,
-      "unread": 6.34,
-      "match actions": 6.6,
-      "journal and news": 6.77,
-      "schedule": 10.7,
-      "standings": 11.98,
-      "followers": 11.71,
-      "transfer": 7.05
-    }
-  },
-  "live_game_rendering": "pending",
-  "play_match": "16 action combinations, both career load orders with and without Mod Studio 0.5.0 (offline)"
+  "edition": "Dashboard",
+  "live": "Final animation and localized builds pending in-game review",
+  "offline": "FL26 and FL27 emulator, both mode orders with and without Mod Studio 0.5.0 capacity changes"
 }

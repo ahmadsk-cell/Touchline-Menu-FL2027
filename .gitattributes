@@ -15,3 +15,4 @@ modules/TouchlineMLDashboard.lua -text
 modules/TouchlineMLDashboard/*.json -text !eol
 *.svg text eol=lf
 locales/*/TouchlineMLDashboard.lua -text
+editions/classic/modules/TouchlineClassicLauncher.lua -text

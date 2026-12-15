@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][string]$SiderDir)
+param([Parameter(Mandatory=$true)][string]$SiderDir,[switch]$SkipPalette)
 . (Join-Path $PSScriptRoot 'scripts\Common.ps1')
 . (Join-Path $PSScriptRoot 'scripts\Check-FL2027.ps1')
 $root=[IO.Path]::GetFullPath($SiderDir)
@@ -51,10 +51,10 @@ $clean=[regex]::Replace($clean,'(?mi)^[ \t]*lua\.module[ \t]*=[ \t]*"(?:\.\\)?(?
 # fallback packs and duplicate palette runtime, keeping their files on disk.
 $legacyRoots='(?mi)^[ \t]*cpk\.root[ \t]*=[ \t]*"\.\\livecpk\\(?:MenuC1987|UIColors|TouchlinePrologue)"[^\r\n]*'
 $clean=[regex]::Replace($clean,$legacyRoots,'; Disabled by Touchline standalone: $0')
-$clean=[regex]::Replace($clean,'(?mi)^[ \t]*lua\.module[ \t]*=[ \t]*"UIColors\.lua"[^\r\n]*','; Disabled by Touchline standalone: $0')
+if(!$SkipPalette){$clean=[regex]::Replace($clean,'(?mi)^[ \t]*lua\.module[ \t]*=[ \t]*"UIColors\.lua"[^\r\n]*','; Disabled by Touchline standalone: $0')}
 # The stock FL 2027 switcher writes green into four entries of this same
 # palette after startup. Keep the theme as the single owner of those colors.
-$clean=[regex]::Replace($clean,'(?mi)^[ \t]*lua\.module[ \t]*=[ \t]*"switcher[\\/]SPcolor\.lua"[^\r\n]*','; Disabled by Touchline FL 2027 palette: $0')
+if(!$SkipPalette){$clean=[regex]::Replace($clean,'(?mi)^[ \t]*lua\.module[ \t]*=[ \t]*"switcher[\\/]SPcolor\.lua"[^\r\n]*','; Disabled by Touchline FL 2027 palette: $0')}
 $section=[regex]::Match($clean,'(?mi)^[ \t]*\[sider\][^\r\n]*(?:\r?\n|$)')
 if(!$section.Success){throw 'Missing [sider] section in sider.ini.'}
 $bodyStart=$section.Index+$section.Length
@@ -67,7 +67,7 @@ $entries=@(
     'cpk.root = ".\livecpk\TouchlinePrologue2"'
     'luajit.ext.enabled = 1'
     ('lua.module = "' + $careerModule + '"')
-    'lua.module = "TouchlineMenuColors.lua"'
+    if(!$SkipPalette){'lua.module = "TouchlineMenuColors.lua"'}
 ) -join $newline
 $prefix=if($section.Value -match '\n$'){''}else{$newline}
 $updated=$clean.Substring(0,$bodyStart)+$prefix+$entries+$newline+$body+$clean.Substring($bodyStart+$bodyLength)

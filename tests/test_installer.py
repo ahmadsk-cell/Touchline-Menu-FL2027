@@ -143,4 +143,17 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(snapshot(self.game),before)
         self.assertFalse((self.game/'TouchlineMenu-backups').exists())
 
+
+    def test_skip_palette(self):
+        ini=self.game/'sider.ini'
+        put(ini,ini.read_bytes()+b'lua.module = "TouchlineMenuColors.lua"\r\nlua.module = "third-party.lua"\r\n')
+        before=snapshot(self.game)
+        result=ps(ROOT/'Install.ps1','-SiderDir',self.game,'-SkipPalette')
+        self.assertEqual(result.returncode,0,result.stderr)
+        self.assertNotIn('TouchlineMenuColors.lua',ini.read_text())
+        self.assertIn('third-party.lua',ini.read_text())
+        backup=sorted((self.game/'TouchlineMenu-backups').iterdir())[-1]
+        self.assertEqual(self.restore(backup).returncode,0)
+        self.assertEqual(before,snapshot(self.game))
+
 if __name__=='__main__':unittest.main(verbosity=2)

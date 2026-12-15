@@ -1,77 +1,73 @@
-# Touchline Menu for FL 2027 · v3.0.1
+# Touchline Menu 3.1.0 for SP Football Life 2027
 
-Master League's Play Match button now checks Transfer Deadline Day, Go to Next Season, Play Match and Advance in that order. This handles a season transition even when the game also offers a match. Skip Match and Coach Mode keep their own actions.
+Choose **one** ZIP. **Classic Atelier** keeps the original career menus and navigation. **Dashboard** adds career cards and direct shortcuts, including Play Match routing for deadline day, the next season, match day and advancing time.
 
-The two career menus use the game's own club tint for accents. Dark panels keep white and gold labels readable even with pale team colors. The right-hand buttons open Touchline and Prologue respectively when those apps are installed. The rest of the game uses the v2.2.5 theme.
+Both editions include The Gaffer title screen, cinematic Side Rail, club accents, translucent menus, a short highlight sweep on career selections and a single BootShapes credit. Kick Off uses a steady selection with matching dark rows.
 
-The game supplies its own version label and native text table. This also preserves updated game text. The career dashboards passed simulated navigation checks. Play Match priority was tested offline. Live save testing is pending. FL27 and localized rendering were checked offline only.
+| Language | Classic Atelier | Dashboard |
+|---|---|---|
+| English | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-en.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-en.zip) |
+| Español | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-es.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-es.zip) |
+| Français | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-fr.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-fr.zip) |
+| Italiano | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-it.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-it.zip) |
+| Português do Brasil | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-pt-br.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-pt-br.zip) |
+| العربية | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-ar.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-ar.zip) |
+| Русский | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-ru.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-ru.zip) |
+| Bahasa Indonesia | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-id.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-id.zip) |
+| Türkçe | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-tr.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-tr.zip) |
 
-[Download v3.0.1](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/tag/v3.0.1) | [Classic Midnight 2.2.5](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v2.2.5/Touchline-Menu-FL2027-v2.2.5-classic-midnight-preview.zip) | [Credits](CREDITS.md)
+[SHA-256 checksums](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/SHA256SUMS.txt)
 
-Choose one package. The unsuffixed ZIP is English. Localized previews cover Spanish, French, Arabic, Italian, Brazilian Portuguese, Russian, Indonesian and Turkish.
+### Installation
 
-## Dashboard previews
+Close the game and Sider, extract the complete ZIP, run **Install.cmd** and enter your SiderAddons folder. Keep the printed backup path. The README inside each ZIP explains how to uninstall.
 
-These previews use sample career data. Club colors change with your team.
+If other 2D overlays look oversaturated, try **Install-No-Palette.cmd** instead. This skips Touchline’s shared color changes and may change text contrast. The original third-party report remains unconfirmed.
 
-![Master League](docs/images/v3-master.png)
+### Language and compatibility
 
-![Become a Legend](docs/images/v3-legend.png)
+Select your matching in-game language. Indonesian uses English as its base. Classic translates the Side Rail and retains native career text. Dashboard also localizes its custom career labels. Arabic, Russian and Turkish use native fonts. Localizations are previews.
 
-## Requirements
+Touchline and Prologue apps are separate. Classic’s BAL Prologue shortcut uses the supported English text table on recognized FL27 builds. The title screen leaves the update label to the game.
 
-- Windows with **SP Football Life 2027** and **Sider 7.3.3 or newer**, with LiveCPK and Lua enabled.
-- Select the matching game text language (English for Indonesian). Football Life supplies the text table, including the installed update label.
+Dashboard routing passed offline checks with and without Mod Studio 0.5.0 capacity changes. The final sweep, localized screens and full season transitions still need live verification. These installers target FL27 only.
 
-All required theme files, fonts, secondary menu assets and the color component are included. Football Life and Sider themselves are not bundled. This build targets FL 2027. The installer checks for a 64-bit `FL_2027.exe` and a unique supported UI palette before changing files. PES 2021, VirtuaRed/UML and other Football Life versions are outside this release's compatibility scope.
+![The Gaffer](docs/images/v310-title.png)
 
-Touchline and Prologue gameplay and story systems are separate projects. No external menu pack or separate UIColors install is required.
+![Side Rail](docs/images/v310-rail.jpg)
+
+## English Dashboard package
+
+
+Dashboard includes the redesigned career cards, Touchline and Prologue shortcuts, and deadline day, next season, match and advance routing. The Side Rail and authored career labels follow your download.
 
 ## Installation
 
-1. Close Football Life and Sider.
-2. Extract the complete v3.0.1 ZIP for your language. For a localized preview, select the matching in-game text language. For **Bahasa Indonesia**, select **English**. That preview translates the Touchline screens and selected stock menu labels. Other game text remains English. The Arabic, Russian, and Turkish previews use the game's original text fonts.
-3. Double-click **Install.cmd** and enter the full path to your **SiderAddons** folder, the folder containing `sider.ini`.
-4. Start Sider and Football Life again.
+1. Close SP Football Life 2027 and Sider. Extract this ZIP completely. Install one edition and language at a time. Use Sider 7.3.3 or later with Lua and LiveCPK enabled.
+2. Run Install.cmd. Enter the path to the SiderAddons folder containing sider.ini. Save the backup path printed at the end.
+3. Launch FL27 normally. Choose the matching game language. For Indonesian, select English. Native text follows the installed game. Arabic, Russian and Turkish use native fonts.
+4. Touchline.exe and Prologue.exe are optional separate apps. Keep them in SiderAddons/TouchlineCompanion and SiderAddons/PrologueCompanion respectively.
 
-Alternatively, from PowerShell in the extracted package:
+## Third-party colors
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -SiderDir 'D:\SP Football Life 2027\SiderAddons'
-```
+If another 2D overlay looks oversaturated, use Install-No-Palette.cmd instead of Install.cmd and restart. This skips the shared Touchline color module. Menu contrast may change. The reported third-party issue remains unconfirmed. Restore the previous installation first if you want to recover its original palette settings.
 
-Replace the example path with your installation. Administrator privileges are normally unnecessary if you can write to that folder.
+## Uninstall
 
-The installer verifies the package, backs up affected files and enables the `TouchlinePrologue2` LiveCPK root, the dashboard and the color module. It enables Sider's LuaJIT extensions and replaces any active dashboard preview or `MLMenuLayoutTrial.lua` entry. Uninstall restores the previous configuration.
-
-The installer creates its backup under `SiderAddons\TouchlineMenu-backups` before writing menu files or Sider settings. If backup creation fails, check that `SiderAddons` is writable and that `TouchlineMenu-backups` is a folder if it already exists. For an FL 2027 installation on Desktop or in OneDrive, check **Windows Security → Protection history** for a blocked write. If Windows blocked the write, use an FL 2027 installation in a writable games folder outside Desktop and OneDrive.
-
-To use the theme with the stock career layout, close Sider and the game, then comment out `lua.module = "TouchlineMLDashboard.lua"` in `sider.ini`.
-
-In Become a Legend, open **Team Info → Player Menu** for the original training, messages and player requests, or **System → Forward Time** for the original time controls.
-
-When upgrading an existing setup, the installer comments out the old MenuC1987, UIColors and TouchlinePrologue roots and the separate `UIColors.lua` module to avoid duplicate menu/palette loading. Their files remain on disk, and uninstall restores the original settings. The stock `switcher\SPcolor.lua` module is also commented out because it overwrites four entries of the theme palette. Its file stays installed, and uninstall restores the original configuration. Other Sider settings, mods and saves are preserved.
-
-Earlier development versions used the same `TouchlinePrologue2` folder. The installer backs them up and removes the obsolete `teamPower.bin` override only when its hash matches a known development copy. An independently edited copy is left for you to resolve.
-
-## Restore the previous setup
-
-Each installation prints its backup directory under `SiderAddons\TouchlineMenu-backups`. Close the game and Sider, then run:
+Close FL27 and Sider. Open PowerShell in this extracted folder, substitute your paths and run
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Uninstall.ps1 -SiderDir 'D:\SP Football Life 2027\SiderAddons' -BackupDirectory 'D:\SP Football Life 2027\SiderAddons\TouchlineMenu-backups\YOUR-BACKUP-FOLDER'
 ```
 
-This restores overwritten files and settings and removes files created by that installation. It stops if a file has changed since installation, so later edits are not silently lost. Keep the extracted package and backup until you no longer need to restore them.
+Restore upgrades newest first. The uninstaller stops if it detects later edits. Preserve those edits before restoring. No career saves are included or changed by this installer.
 
-## Compatibility and troubleshooting
 
-- **No visual changes:** restart both Sider and the game; confirm `TouchlinePrologue2` and `TouchlineMenuColors.lua` are enabled, with LiveCPK and Lua enabled.
+## Troubleshooting
+
+- **No visual changes:** restart both Sider and the game. For the default palette, confirm `TouchlinePrologue2` and `TouchlineMenuColors.lua` are enabled, with LiveCPK and Lua enabled.
 - **Master League uses the stock layout:** check `sider.log` for `MLLAYOUT` entries. The dashboard checks executable signatures at runtime and falls back on unsupported builds. Include those log lines and your FL 2027 version when reporting an issue.
 - **Schedule or a text-entry screen is blank:** use this complete release, not an older development ZIP. If another mod overrides the same files, check LiveCPK priority. Report the game version and active menu mods with a screenshot.
 - **Different icons during a licensed competition:** the premium Game Plan set targets the default menu. Competitions can provide their own menu layouts and icons.
 - **Other menu mods:** they can override the same files or runtime colors. Use one default menu theme at a time. The installer backs up existing theme files and settings; it does not merge other menu layouts.
 - The intro overrides `movie/intro/FL2027.usm`. Competition-specific intro movies remain controlled by the existing setup.
-
-Compatibility checks use the supplied FL 2027 executable (file version 27.0.0.0, installed game version 27.1.0). They verify the unique palette signature, the `FL2027.usm` startup movie reference, and the unchanged title-screen layout. Installer/restore tests and a LuaJIT palette initialization/reload test are included. The aligned title screen, portrait main menu, career load list, dark information background and Game Plan screen were also observed in a live session. Known older Touchline text tables are backed up and retired during upgrade. Intro playback has not been fully observed. See `VERIFICATION.json` for the precise scope. Competition-specific themes and additional menu servers can override the default theme.
-

@@ -463,12 +463,12 @@
     {
       "path": "common/menu/general/titlePressStart_tex/titlePressStart_pes.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "e045bb1cebaf11a2b5ff250303d0818a2f33b1d540f4b3360c9a58e18ba25b4e"
+      "sha256": "0ff81420b75b374d213fb591b2331525eceb438548f0e79d1b7a6d2623e1f0c9"
     },
     {
       "path": "common/menu/general/topModeSelectDMM.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "3d75b5d44b6e8826da0f8a6fda696b9a0217667bb112cdbce552fcee965331b9",
+      "sha256": "4e27f9c504b6f5d6a2533ed9c467329118299df6994cff6d035d0174ec5629a7",
       "revision": "1.1.2: MyClub and Gallery icon assignments swapped in all seven scenes"
     },
     {
@@ -599,7 +599,7 @@
     {
       "path": "common/menu/parts/cmnTeamSelect.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "404c8d2255283fc3a485a82d85cddfe0808d4978e47c484f48426e4d1624e98c"
+      "sha256": "f024d6f3667bd34684306cf7bb81e948162ae73b54f1b42884ed2d0e47cf4861"
     },
     {
       "path": "common/menu/parts/playerGraph.bin",
@@ -674,7 +674,7 @@
     {
       "path": "common/menu/system/cmnPlate.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "8d1f1da770ec312b8924727d7868a3a66a09b95c2393fb4c7cf6fee7ad79c190"
+      "sha256": "9b22fb5cccc0523e2aeb196aac2cdaba88cb0806812cf34c4158294abb40a810"
     },
     {
       "path": "common/menu/system/cmnTextInputDialog.bin",
@@ -689,22 +689,22 @@
     {
       "path": "common/menu/system/cmnTextureAcl.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "d3b2ac1ae885a0d8ab96bab26949b92fa118f6817baf4419ebae2d60e529a1e5"
+      "sha256": "cd43b6d7130a345b845059bca16c65a299c37cd269495bca5d3f41958e60d128"
     },
     {
       "path": "common/menu/system/cmnTextureEuro.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "7d542655502dc2c3d9a8a5d354119cb1a02ef1463c673d010fa91f22f30c44e8"
+      "sha256": "115498d360fa69cbd44dcf750877b4e1ceef572fc2122a890cbade2ea06cf096"
     },
     {
       "path": "common/menu/system/cmnTexturePes.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "741e8e6933e2d7cb0409f9b27c37b805e8ba7616c36e1f8676e35b94e32ffe76"
+      "sha256": "447c455ea0560373f3a0bec7769d30b52ead7b3ec5ee861ee7791769593a6029"
     },
     {
       "path": "common/menu/system/systemBgAnime.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "55a9cf249e00eb961eb247f5e6be1d97229bf693762d4a158debd6816dd60c3c"
+      "sha256": "27409624f747b4675e6aacec2e59376b7f2c5d3865ea20f7e7b0be4fca1bf667"
     },
     {
       "path": "common/menu/system/systemBgAnime_0_tex.bin",
@@ -729,47 +729,47 @@
     {
       "path": "common/menu/system/systemBg_tex/systemBgAclMainMenu.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "22507b0d2184e13ea111ca1ba9055183cf74b82614d5cac3f0258d4175907cd3"
+      "sha256": "4038ee299ac2414dd4587cedfd17061baef30012ed386200805599696acd04c6"
     },
     {
       "path": "common/menu/system/systemBg_tex/systemBgAclMenu.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "98caf4ce408206e93a00a8056569baaba1305715cabe99b51d4d50da68d3c86f"
+      "sha256": "07a8f6f5f9c612bcc11438a20bc26e261ac2ae8141259aaa310ed9b7f62b0556"
     },
     {
       "path": "common/menu/system/systemBg_tex/systemBgCrossfade_0.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "4ec542290c209ce18beaad000b74b5144ad48520a58a05c71a8eca2ecbb73969"
+      "sha256": "aac2b577f79ac9e27ee81747d500e6fe8d94be6bf50a9aa43092109f51aa7377"
     },
     {
       "path": "common/menu/system/systemBg_tex/systemBgCrossfade_1.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "91dab17f36b6c6ea7a17813a31bf1722811a3fabb051216fd053822d09cd8250"
+      "sha256": "51b2b2b8b2df61b9e7130a743f4260e284bc305e5de412ccaf40ee8682f4143c"
     },
     {
       "path": "common/menu/system/systemBg_tex/systemBgCrossfade_2.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "f36566b82119987ab45e824f6535114d1c054560673e98613b6ad519cf0c8ad9"
+      "sha256": "38b7c847eba592d4dc1da3d029db62e3f2aeaebcfe47489a878511e062ab6cf2"
     },
     {
       "path": "common/menu/system/systemBg_tex/systemBgCrossfade_3.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "97984d729469f71fd1721ffdda0dbf29fd0218d67771ea83cb94b322071603f9"
+      "sha256": "a482fb4aece1555f96186acca258c8cb6522ef5b3716c2b1bb172d546fd87f3c"
     },
     {
       "path": "common/menu/system/systemBg_tex/systemBgEuroMenu.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "5e2fd908967723a28c09948b1be1527918d262d7eec2cdffff7ae07787c1ea6e"
+      "sha256": "bc24886b342598bd425b4860c738f16e54735428ed7da604a5188bcca214d231"
     },
     {
       "path": "common/menu/system/systemBg_tex/systemBgIccMenu.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "24f83d5d3417495b7495c833d6e444b12c101db2cdb56f11e7a5c4292bf50447"
+      "sha256": "4dd651bcc831e4dbe3cfd4331656bc02a9ad04d617f1d957124882ff4ad162ee"
     },
     {
       "path": "common/menu/system/systemBg_tex/systemBgMlFavoritePlayers.bin",
       "source_pack": "TouchlinePrologue2",
-      "sha256": "9546f16a037dc032bc5714d7d1f871b3a617b746c5be5a9742ee80fe09889e7b"
+      "sha256": "7fa32a07ca06ea6dfe35eae71a5eab542607bf58a467a1725a4b6fbbed820e62"
     },
     {
       "path": "eng/menu/system/cmnIcon.bin",

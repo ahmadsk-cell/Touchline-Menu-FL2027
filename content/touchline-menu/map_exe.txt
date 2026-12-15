@@ -87,6 +87,6 @@
 75, C3A46CFF   # Green Text (Tournament Draw Results)
 76, C3A46CFF   
 77, FFFFFFFF   # Music Player (Artist and Song Name), Sub Info
-78, C3A46CFF   # Green Text Selection Colour
-79, C3A46CFF   # Green Text Selection Colour (AFC Champions League)
+78, FFE1A4FF   # Green Text Selection Colour
+79, FFE1A4FF   # Green Text Selection Colour (AFC Champions League)
 80, C3A46C66   # Text Outline Colour (Controller Button Info)
