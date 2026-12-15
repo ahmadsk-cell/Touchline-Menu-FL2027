@@ -18,6 +18,24 @@ Both editions include The Gaffer title screen, cinematic Side Rail, club accents
 
 [SHA-256 checksums](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/SHA256SUMS.txt)
 
+## Classic Atelier in game
+
+Captured in FL27 at 1920 × 1080. Select a screenshot to see it at full size.
+
+### Master League · Palermo FC
+
+[![Palermo FC’s pink and black Master League menu with news, standings and four fixtures](docs/images/v310-classic-master-league.png)](docs/images/v310-classic-master-league.png)
+
+### Become a Legend · CE Sabadell FC
+
+[![CE Sabadell FC career news, standings, fixtures and followers in Become a Legend](docs/images/v310-classic-become-a-legend.png)](docs/images/v310-classic-become-a-legend.png)
+
+## Shared artwork
+
+| The Gaffer · Title screen | Side Rail · Main menu |
+| --- | --- |
+| [![The Gaffer](docs/images/v310-title.png)](docs/images/v310-title.png) | [![Side Rail](docs/images/v310-rail.jpg)](docs/images/v310-rail.jpg) |
+
 ### Installation
 
 Close the game and Sider, extract the complete ZIP, run **Install.cmd** and enter your SiderAddons folder. Keep the printed backup path. The README inside each ZIP explains how to uninstall.
@@ -39,10 +57,6 @@ Select your matching in-game language. Indonesian uses English as its base. Clas
 Touchline and Prologue apps are separate. Classic’s BAL Prologue shortcut uses the supported English text table on recognized FL27 builds. The title screen leaves the update label to the game.
 
 Dashboard routing passed offline checks with and without Mod Studio 0.5.0 capacity changes. The final sweep, localized screens and full season transitions still need live verification. These installers target FL27 only.
-
-![The Gaffer](docs/images/v310-title.png)
-
-![Side Rail](docs/images/v310-rail.jpg)
 
 ## English Dashboard package
 
