@@ -24,6 +24,14 @@ Close the game and Sider, extract the complete ZIP, run **Install.cmd** and ente
 
 If other 2D overlays look oversaturated, try **Install-No-Palette.cmd** instead. This skips Touchline’s shared color changes and may change text contrast. The original third-party report remains unconfirmed.
 
+### Known issue with Kick Off
+
+We saw intermittent crashes while scrolling through teams and leagues in FL27 Classic. One repeat test ended cleanly with Sider’s JIT compiler disabled. The cause is still under investigation. Both installers preserve your existing JIT setting.
+
+If you encounter this crash, close the game and Sider, back up `SiderAddons\sider.ini`, and set `jit.enabled = 0` under `[sider]`. Replace the existing line if present. Keep `lua.enabled = 1` and `luajit.ext.enabled = 1`. Restart and repeat the same steps. This affects all Sider Lua modules and may reduce performance. Restore your backup with the game and Sider closed to undo the change.
+
+If the crash continues, please report the FL version, whether you opened a career first, and the last league or team selected. Include the relevant lines from `sider.log` with personal paths removed.
+
 ### Language and compatibility
 
 Select your matching in-game language. Indonesian uses English as its base. Classic translates the Side Rail and retains native career text. Dashboard also localizes its custom career labels. Arabic, Russian and Turkish use native fonts. Localizations are previews.
