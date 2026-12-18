@@ -1,4 +1,4 @@
-$ErrorActionPreference='Stop'
+﻿$ErrorActionPreference='Stop'
 function Get-ContainedPath([string]$Root,[string]$Relative) {
     if([IO.Path]::IsPathRooted($Relative) -or $Relative -match '(^|[\\/])\.\.([\\/]|$)'){throw "Invalid relative path: $Relative"}
     $base=[IO.Path]::GetFullPath($Root).TrimEnd('\','/')
@@ -13,7 +13,7 @@ function Get-Sha([string]$Path) {
     finally { $stream.Dispose();$algorithm.Dispose() }
 }
 function Copy-Checked([string]$Source,[string]$Destination,[string]$Hash) {
-    New-Item -ItemType Directory -Path (Split-Path -Parent $Destination) -Force | Out-Null
+    [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($Destination)) | Out-Null
     Copy-Item -LiteralPath $Source -Destination $Destination
     if((Get-Sha $Destination) -ne $Hash){throw "Copy verification failed: $Destination"}
 }

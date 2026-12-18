@@ -1,0 +1,7 @@
+{
+  "version": "3.2.0",
+  "language": "id",
+  "edition": "Dashboard",
+  "graphics": "Offline D3D11 WARP at 1080p and 2160p",
+  "live": "FL26 Dashboard careers and badge lighting tested locally. Classic on FL26 and UHD rendering checked offline."
+}

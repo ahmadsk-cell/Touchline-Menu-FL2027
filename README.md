@@ -1,107 +1,110 @@
-# Touchline Menu 3.1.0 for SP Football Life 2027
+# Touchline Menu 3.2.0 for SP Football Life 2026 and 2027
 
-Choose **one** ZIP. **Classic Atelier** keeps the original career menus and navigation. **Dashboard** adds career cards and direct shortcuts, including Play Match routing for deadline day, the next season, match day and advancing time.
+**Download one ZIP** from the table for your game. Choose your language and either Classic Atelier or Dashboard. Each ZIP is a full installation. Use the links below instead of GitHub’s automatic source archives.
 
-Both editions include The Gaffer title screen, cinematic Side Rail, club accents, translucent menus, a short highlight sweep on career selections and a single BootShapes credit. Kick Off uses a steady selection with matching dark rows.
+- **Classic Atelier** keeps the original Master League and Become a Legend navigation with club-coloured panels.
+- **Dashboard** adds rounded glass cards, a match calendar, direct shortcuts and Play Match routing for advancing time, deadline day, season changes and fixtures.
+
+
+## Football Life 2026 downloads
 
 | Language | Classic Atelier | Dashboard |
 |---|---|---|
-| English | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-en.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-en.zip) |
-| Español | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-es.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-es.zip) |
-| Français | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-fr.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-fr.zip) |
-| Italiano | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-it.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-it.zip) |
-| Português do Brasil | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-pt-br.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-pt-br.zip) |
-| العربية | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-ar.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-ar.zip) |
-| Русский | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-ru.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-ru.zip) |
-| Bahasa Indonesia | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-id.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-id.zip) |
-| Türkçe | [Download Classic](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Classic-tr.zip) | [Download Dashboard](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/Touchline-Menu-FL2027-v3.1.0-Dashboard-tr.zip) |
+| English | [FL26 Classic · EN](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Classic-en.zip) | [FL26 Dashboard · EN](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Dashboard-en.zip) |
+| Español | [FL26 Classic · ES](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Classic-es.zip) | [FL26 Dashboard · ES](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Dashboard-es.zip) |
+| Français | [FL26 Classic · FR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Classic-fr.zip) | [FL26 Dashboard · FR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Dashboard-fr.zip) |
+| Italiano | [FL26 Classic · IT](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Classic-it.zip) | [FL26 Dashboard · IT](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Dashboard-it.zip) |
+| Português do Brasil | [FL26 Classic · PT-BR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Classic-pt-br.zip) | [FL26 Dashboard · PT-BR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Dashboard-pt-br.zip) |
+| العربية | [FL26 Classic · AR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Classic-ar.zip) | [FL26 Dashboard · AR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Dashboard-ar.zip) |
+| Русский | [FL26 Classic · RU](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Classic-ru.zip) | [FL26 Dashboard · RU](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Dashboard-ru.zip) |
+| Bahasa Indonesia | [FL26 Classic · ID](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Classic-id.zip) | [FL26 Dashboard · ID](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Dashboard-id.zip) |
+| Türkçe | [FL26 Classic · TR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Classic-tr.zip) | [FL26 Dashboard · TR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2026-v3.2.0-Dashboard-tr.zip) |
 
-[SHA-256 checksums](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.1.0/SHA256SUMS.txt)
+## Football Life 2027 downloads
 
-## Classic Atelier in game
+| Language | Classic Atelier | Dashboard |
+|---|---|---|
+| English | [FL27 Classic · EN](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Classic-en.zip) | [FL27 Dashboard · EN](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Dashboard-en.zip) |
+| Español | [FL27 Classic · ES](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Classic-es.zip) | [FL27 Dashboard · ES](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Dashboard-es.zip) |
+| Français | [FL27 Classic · FR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Classic-fr.zip) | [FL27 Dashboard · FR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Dashboard-fr.zip) |
+| Italiano | [FL27 Classic · IT](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Classic-it.zip) | [FL27 Dashboard · IT](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Dashboard-it.zip) |
+| Português do Brasil | [FL27 Classic · PT-BR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Classic-pt-br.zip) | [FL27 Dashboard · PT-BR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Dashboard-pt-br.zip) |
+| العربية | [FL27 Classic · AR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Classic-ar.zip) | [FL27 Dashboard · AR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Dashboard-ar.zip) |
+| Русский | [FL27 Classic · RU](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Classic-ru.zip) | [FL27 Dashboard · RU](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Dashboard-ru.zip) |
+| Bahasa Indonesia | [FL27 Classic · ID](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Classic-id.zip) | [FL27 Dashboard · ID](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Dashboard-id.zip) |
+| Türkçe | [FL27 Classic · TR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Classic-tr.zip) | [FL27 Dashboard · TR](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-FL2027-v3.2.0-Dashboard-tr.zip) |
 
-Captured in FL27 at 1920 × 1080. Select a screenshot to see it at full size.
+[SHA-256 checksums](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/SHA256SUMS.txt)
 
-### Master League · Palermo FC
+## What's new
 
-[![Palermo FC’s pink and black Master League menu with news, standings and four fixtures](docs/images/v310-classic-master-league.png)](docs/images/v310-classic-master-league.png)
+Both editions include the sharper Touchline wordmark, updated Kick-Off and controller selection, career entry screens, match setup, Game Plan, pause menu, statistics, settings and loading tips. In both career modes, gold text and a softly pulsing underline mark the selected top tab.
 
-### Become a Legend · CE Sabadell FC
+**Dynamic badge lighting** samples each crest to colour the panels in team selection and lineups on FL26 and FL27. The default installer enables it. Browse teams with **Up and Down**.
 
-[![CE Sabadell FC career news, standings, fixtures and followers in Become a Legend](docs/images/v310-classic-become-a-legend.png)](docs/images/v310-classic-become-a-legend.png)
-
-## Dashboard layouts
-
-The Real Betis screenshot shows Dashboard v3.1.0 running in FL26. The Dijon image is an earlier preview of the Become a Legend layout.
-
-### Master League · Real Betis
-
-[![Master League Dashboard showing match controls, schedule, standings, top scorers and the Touchline shortcut](docs/images/v310-dashboard-master-league.png)](docs/images/v310-dashboard-master-league.png)
-
-### Become a Legend · Dijon FCO (preview)
-
-[![Become a Legend Dashboard showing player information, standings, schedule and the Prologue shortcut](docs/images/dashboard-dijon-preview.png)](docs/images/dashboard-dijon-preview.png)
-
-## Shared artwork
-
-| The Gaffer · Title screen | Side Rail · Main menu |
-| --- | --- |
-| [![The Gaffer](docs/images/v310-title.png)](docs/images/v310-title.png) | [![Side Rail](docs/images/v310-rail.jpg)](docs/images/v310-rail.jpg) |
-
-### Installation
-
-Close the game and Sider, extract the complete ZIP, run **Install.cmd** and enter your SiderAddons folder. Keep the printed backup path. The README inside each ZIP explains how to uninstall.
-
-If other 2D overlays look oversaturated, try **Install-No-Palette.cmd** instead. This skips Touchline’s shared color changes and may change text contrast. The original third-party report remains unconfirmed.
-
-### Known issue with Kick Off
-
-We saw intermittent crashes while scrolling through teams and leagues in FL27 Classic. One repeat test ended cleanly with Sider’s JIT compiler disabled. The cause is still under investigation. Both installers preserve your existing JIT setting.
-
-If you encounter this crash, close the game and Sider, back up `SiderAddons\sider.ini`, and set `jit.enabled = 0` under `[sider]`. Replace the existing line if present. Keep `lua.enabled = 1` and `luajit.ext.enabled = 1`. Restart and repeat the same steps. This affects all Sider Lua modules and may reduce performance. Restore your backup with the game and Sider closed to undo the change.
-
-If the crash continues, please report the FL version, whether you opened a career first, and the last league or team selected. Include the relevant lines from `sider.log` with personal paths removed.
-
-### Language and compatibility
-
-Select your matching in-game language. Indonesian uses English as its base. Classic translates the Side Rail and retains native career text. Dashboard also localizes its custom career labels. Arabic, Russian and Turkish use native fonts. Localizations are previews.
-
-Touchline and Prologue apps are separate. Classic’s BAL Prologue shortcut uses the supported English text table on recognized FL27 builds. The title screen leaves the update label to the game.
-
-Dashboard routing passed offline checks with and without Mod Studio 0.5.0 capacity changes. The final sweep, localized screens and full season transitions still need live verification. These installers target FL27 only.
-
-## English Dashboard package
-
-
-Dashboard includes the redesigned career cards, Touchline and Prologue shortcuts, and deadline day, next season, match and advance routing. The Side Rail and authored career labels follow your download.
+**FL Mod Studio 0.5.0** compatibility is built into every Dashboard ZIP. Skip the separate v3.1.0 preview patch. Both career load orders passed offline tests using simulated Mod Studio configurations.
 
 ## Installation
 
-1. Close SP Football Life 2027 and Sider. Extract this ZIP completely. Install one edition and language at a time. Use Sider 7.3.3 or later with Lua and LiveCPK enabled.
-2. Run Install.cmd. Enter the path to the SiderAddons folder containing sider.ini. Save the backup path printed at the end.
-3. Launch FL27 normally. Choose the matching game language. For Indonesian, select English. Native text follows the installed game. Arabic, Russian and Turkish use native fonts.
-4. Touchline.exe and Prologue.exe are optional separate apps. Keep them in SiderAddons/TouchlineCompanion and SiderAddons/PrologueCompanion respectively.
+1. Close Football Life and Sider. Extract the entire ZIP to a new folder. Choose one edition and one language. Both games require Sider 7.3.3 or newer and LiveCPK and Lua enabled.
+2. Run one of the launchers below. Paste the path to the game's SiderAddons folder containing sider.ini. Quoted paths and folders such as Program Files (x86) are supported.
+3. Keep the backup folder path printed by the installer. Launch your game normally and use the matching game language. For Indonesian, choose English. Arabic, Russian and Turkish use the game's fonts.
+4. To change options, close the game and Sider, then run the preferred launcher. Each installation creates another restore point.
 
-## Third-party colors
+| Launcher | Badge glow | Touchline UI colours |
+|---|---|---|
+| Install.cmd | On | On |
+| Install-No-Glow.cmd | Off | On |
+| Install-No-Palette.cmd | On | Off |
+| Install-No-Glow-No-Palette.cmd | Off | Off |
 
-If another 2D overlay looks oversaturated, use Install-No-Palette.cmd instead of Install.cmd and restart. This skips the shared Touchline color module. Menu contrast may change. The reported third-party issue remains unconfirmed. Restore the previous installation first if you want to recover its original palette settings.
+The optional badge glow uses TouchlineLight.lua and TouchlineLight.dll with Direct3D 11 on both games. It samples the visible crest and may differ from official club colours. No ReShade or external controller utility is required. A no-glow install skips both files and disables the Sider entry, leaving any previously installed copies inactive. Use this option first for graphics issues or crashes in team selection. If another 2D module looks oversaturated, try a no-palette option. Menu contrast may change.
 
-## Uninstall
+Use Up and Down to browse the horizontal Kick-Off selector. The first and last entries retain native behaviour. Screen layouts use 1920 × 1080 design coordinates. UHD checks cover 16:9 geometry and simulated 3840 × 2160 graphics. Text rendering may vary with fonts, language and other mods.
 
-Close FL27 and Sider. Open PowerShell in this extracted folder, substitute your paths and run
+Touchline.exe and Prologue.exe are separate optional applications. Their folders are SiderAddons/TouchlineCompanion and SiderAddons/PrologueCompanion. No career saves are modified.
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Uninstall.ps1 -SiderDir 'D:\SP Football Life 2027\SiderAddons' -BackupDirectory 'D:\SP Football Life 2027\SiderAddons\TouchlineMenu-backups\YOUR-BACKUP-FOLDER'
-```
+## Restore or uninstall
 
-Restore upgrades newest first. The uninstaller stops if it detects later edits. Preserve those edits before restoring. No career saves are included or changed by this installer.
+Close your game and Sider. Run Uninstall.cmd from the extracted package. Supply the SiderAddons path and the full backup path from the installation you want to reverse. The backups are under SiderAddons/TouchlineMenu-backups. Restore in reverse order, starting with the newest backup. Restoring an upgrade returns you to your previous version. If you edited a tracked file after installation, the uninstaller stops before overwriting it. Preserve those edits before restoring.
+
+If you need help, include the edition, language, game version, screen resolution, exact menu and a fresh sider.log with private paths removed.
 
 
-## Troubleshooting
+## Languages and compatibility
 
-- **No visual changes:** restart both Sider and the game. For the default palette, confirm `TouchlinePrologue2` and `TouchlineMenuColors.lua` are enabled, with LiveCPK and Lua enabled.
-- **Master League uses the stock layout:** check `sider.log` for `MLLAYOUT` entries. The dashboard checks executable signatures at runtime and falls back on unsupported builds. Include those log lines and your FL 2027 version when reporting an issue.
-- **Schedule or a text-entry screen is blank:** use this complete release, not an older development ZIP. If another mod overrides the same files, check LiveCPK priority. Report the game version and active menu mods with a screenshot.
-- **Different icons during a licensed competition:** the premium Game Plan set targets the default menu. Competitions can provide their own menu layouts and icons.
-- **Other menu mods:** they can override the same files or runtime colors. Use one default menu theme at a time. The installer backs up existing theme files and settings; it does not merge other menu layouts.
-- The intro overrides `movie/intro/FL2027.usm`. Competition-specific intro movies remain controlled by the existing setup.
+Classic uses the game’s career text. Dashboard translates its custom career labels. FL26 Classic keeps the native BAL Player Menu. For the Prologue shortcut on FL26, choose Dashboard. FL27 Classic requires a supported English text table for that shortcut.
+
+The same ZIP supports 1080p and 4K. The 4K graphics checks used simulated frames. FL26 Classic was checked offline. The FL27 Classic and FL26 Dashboard previews were tested in-game.
+
+## Gallery
+
+| Main menu | Kick-Off |
+|---|---|
+| [![Main menu](docs/images/v320-main-menu.png)](docs/images/v320-main-menu.png) | [![Kick-Off](docs/images/v320-kickoff.png)](docs/images/v320-kickoff.png) |
+| Packed Kick-Off scene with the new wordmark | Club-colour preview · Madrid and Roma |
+
+| Classic Atelier · Master League | Classic Atelier · Become a Legend |
+|---|---|
+| [![Classic Atelier · Master League](docs/images/v320-classic-ml.png)](docs/images/v320-classic-ml.png) | [![Classic Atelier · Become a Legend](docs/images/v320-classic-bal.png)](docs/images/v320-classic-bal.png) |
+| FL27 screenshot · existing Palermo career layout | FL27 screenshot · existing Sabadell career layout |
+
+| Dashboard · Master League | Dashboard · Become a Legend |
+|---|---|
+| [![Dashboard · Master League](docs/images/v320-dashboard-ml.png)](docs/images/v320-dashboard-ml.png) | [![Dashboard · Become a Legend](docs/images/v320-bal.png)](docs/images/v320-bal.png) |
+| Layout preview · FC Lorient | Layout preview · Dijon FCO |
+
+| Match setup | Pause menu |
+|---|---|
+| [![Match setup](docs/images/v320-setup.png)](docs/images/v320-setup.png) | [![Pause menu](docs/images/v320-pause.png)](docs/images/v320-pause.png) |
+| Badge lighting preview | Artwork preview with sample match data |
+
+| Match statistics | Game Plan and match icons |
+|---|---|
+| [![Match statistics](docs/images/v320-statistics.png)](docs/images/v320-statistics.png) | [![Game Plan and match icons](docs/images/v320-icons.png)](docs/images/v320-icons.png) |
+| Artwork preview with sample match data | Icon preview |
+
+| Personal preset | Loading tips |
+|---|---|
+| [![Personal preset](docs/images/v320-preset.png)](docs/images/v320-preset.png) | [![Loading tips](docs/images/v320-tips.png)](docs/images/v320-tips.png) |
+| Selection preview | Artwork preview with sample text |

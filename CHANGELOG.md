@@ -1,3 +1,9 @@
+# 3.2.0
+
+Updated Kick-Off, controller selection, career entry screens, match setup, Game Plan, pause, statistics, settings and loading tips. The sharper Touchline logo appears on all seven main-menu scenes. Optional badge glow and UI colour controls are included. Master League and Become a Legend now highlight the selected top tab with gold text and a softly pulsing underline in both editions.
+
+Dashboard adds rounded glass career cards, club colours and direct shortcuts. The Side Rail and custom career labels follow your download. Play Match includes time advancement, transfer deadline day and season transitions. The Mod Studio 0.5.0 compatibility changes are included.
+
 # 3.1.0
 
 The Gaffer title screen, cinematic Side Rail, dark translucent rows, champagne selection, a short career focus sweep, single career footer and optional palette-free installer.

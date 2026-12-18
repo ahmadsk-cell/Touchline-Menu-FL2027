@@ -1,24 +1,29 @@
-# Touchline Menu v3.1.0 · Classic · ar
+# Touchline Menu 3.2.0 · Classic Atelier · العربية
 
-Classic Atelier keeps native career navigation. Manager’s Office opens Touchline. Prologue in the BAL player menu requires the companion and a supported English FL27 text table. The localized Side Rail follows your download. Career text follows the game.
+Classic Atelier preserves native career navigation. The Side Rail follows your download. Career text follows the game. Manager’s Office includes Touchline. The BAL Prologue shortcut requires a supported English text table.
 
-## Installation
+## Install or upgrade from 3.1.0
 
-1. Close SP Football Life 2027 and Sider. Extract this ZIP completely. Install one edition and language at a time. Use Sider 7.3.3 or later with Lua and LiveCPK enabled.
-2. Run Install.cmd. Enter the path to the SiderAddons folder containing sider.ini. Save the backup path printed at the end.
-3. Launch FL27 normally. Choose the matching game language. For Indonesian, select English. Native text follows the installed game. Arabic, Russian and Turkish use native fonts.
-4. Touchline.exe and Prologue.exe are optional separate apps. Keep them in SiderAddons/TouchlineCompanion and SiderAddons/PrologueCompanion respectively.
+1. Close Football Life and Sider. Extract the entire ZIP to a new folder. Choose one edition and one language. The installer targets SP Football Life 2027 with Sider 7.3.3 or newer and LiveCPK and Lua enabled.
+2. Run one of the launchers below. Paste the path to the game's SiderAddons folder containing sider.ini. Quoted paths and folders such as Program Files (x86) are supported.
+3. Keep the backup folder path printed by the installer. Launch FL27 normally and use the matching game language. For Indonesian, choose English. Arabic, Russian and Turkish use the game's fonts.
+4. To change options, close the game and Sider, then run the preferred launcher. Each installation creates another restore point.
 
-## Third-party colors
+| Launcher | Badge glow | Touchline UI colours |
+|---|---|---|
+| Install.cmd | On | On |
+| Install-No-Glow.cmd | Off | On |
+| Install-No-Palette.cmd | On | Off |
+| Install-No-Glow-No-Palette.cmd | Off | Off |
 
-If another 2D overlay looks oversaturated, use Install-No-Palette.cmd instead of Install.cmd and restart. This skips the shared Touchline color module. Menu contrast may change. The reported third-party issue remains unconfirmed. Restore the previous installation first if you want to recover its original palette settings.
+The optional badge glow uses TouchlineLight.lua and TouchlineLight.dll with Direct3D 11 on FL27. It samples the visible crest and may differ from official club colours. No ReShade or external controller utility is required. A no-glow install skips both files and disables the Sider entry, leaving any previously installed copies inactive. Use this option first for graphics issues or crashes in team selection. If another 2D module looks oversaturated, try a no-palette option. Menu contrast may change.
 
-## Uninstall
+Use Up and Down to browse the horizontal Kick-Off selector. The first and last entries retain native behaviour. Screen layouts use 1920 × 1080 design coordinates. UHD checks cover 16:9 geometry and simulated 3840 × 2160 graphics. Text rendering may vary with fonts, language and other mods.
 
-Close FL27 and Sider. Open PowerShell in this extracted folder, substitute your paths and run
+Touchline.exe and Prologue.exe are separate optional applications. Their folders are SiderAddons/TouchlineCompanion and SiderAddons/PrologueCompanion. No career saves are modified.
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Uninstall.ps1 -SiderDir 'D:\SP Football Life 2027\SiderAddons' -BackupDirectory 'D:\SP Football Life 2027\SiderAddons\TouchlineMenu-backups\YOUR-BACKUP-FOLDER'
-```
+## Restore or uninstall
 
-Restore upgrades newest first. The uninstaller stops if it detects later edits. Preserve those edits before restoring. No career saves are included or changed by this installer.
+Close FL27 and Sider. Run Uninstall.cmd from the extracted package. Supply the SiderAddons path and the full backup path from the installation you want to reverse. The backups are under SiderAddons/TouchlineMenu-backups. Restore in reverse order, starting with the newest backup. Restoring an upgrade returns you to your previous version. If you edited a tracked file after installation, the uninstaller stops before overwriting it. Preserve those edits before restoring.
+
+If you need help, include the edition, language, game version, screen resolution, exact menu and a fresh sider.log with private paths removed.

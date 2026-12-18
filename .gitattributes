@@ -16,3 +16,8 @@ modules/TouchlineMLDashboard/*.json -text !eol
 *.svg text eol=lf
 locales/*/TouchlineMLDashboard.lua -text
 editions/classic/modules/TouchlineClassicLauncher.lua -text
+
+*.dll binary
+modules/TouchlineLight.lua -text
+editions/fl26/modules/*.lua -text
+editions/fl26/modules/*.lua whitespace=cr-at-eol

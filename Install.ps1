@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][string]$SiderDir,[switch]$SkipPalette)
+﻿param([Parameter(Mandatory=$true)][string]$SiderDir,[switch]$SkipPalette,[switch]$SkipGlow)
 . (Join-Path $PSScriptRoot 'scripts\Common.ps1')
 . (Join-Path $PSScriptRoot 'scripts\Check-FL2027.ps1')
 $root=[IO.Path]::GetFullPath($SiderDir)
@@ -6,13 +6,17 @@ $iniPath=Get-ContainedPath $root 'sider.ini'
 if(!(Test-Path -LiteralPath $iniPath -PathType Leaf)){throw 'Select the SiderAddons folder containing sider.ini.'}
 Test-FL2027Executable (Join-Path (Split-Path -Parent $root) 'FL_2027.exe')
 $encoding=[Text.Encoding]::GetEncoding(28591)
-$ini=$encoding.GetString([IO.File]::ReadAllBytes($iniPath))
+$iniBytes=[IO.File]::ReadAllBytes($iniPath)
+$hasBom=($iniBytes.Length -ge 3 -and $iniBytes[0] -eq 239 -and $iniBytes[1] -eq 187 -and $iniBytes[2] -eq 191)
+$ini=$encoding.GetString($iniBytes)
+if($hasBom){$ini=$ini.Substring(3)}
 foreach($setting in @('livecpk','lua')){
     if($ini -match ('(?mi)^[ \t]*'+$setting+'\.enabled[ \t]*=[ \t]*0(?:[ \t;]|$)')){throw "Enable $setting in sider.ini before installing."}
 }
 $manifest=Get-Content -LiteralPath (Join-Path $PSScriptRoot 'manifest.json') -Raw | ConvertFrom-Json
 $classic = $manifest.edition -eq 'classic'
-$modulePayload=@(
+$glowFiles=@('modules/TouchlineLight.lua','modules/TouchlineLight.dll')
+$modulePayload=$glowFiles+@(
     'modules/TouchlineMenuColors.lua',
     'modules/TouchlineClassicLauncher.lua',
     'modules/TouchlineClassicML.bin',
@@ -29,10 +33,14 @@ foreach($item in $manifest.files){
     if($seen.ContainsKey($item.path)){throw 'Duplicate manifest path'};$seen[$item.path]=$true
     if($item.path -notmatch '^livecpk/TouchlinePrologue2/' -and $item.path -notin $modulePayload -and
         $item.path -notin @('content/touchline-menu/map_exe.txt','content/touchline-menu/ui_bin_colors.ini')){throw 'Unexpected payload path'}
+    if($SkipGlow -and $item.path -in $glowFiles){continue}
     $source=Get-ContainedPath $PSScriptRoot $item.path
     $target=Get-ContainedPath $root $item.path
     if(!(Test-Path -LiteralPath $source -PathType Leaf) -or (Get-Sha $source) -ne $item.sha256){throw "Package checksum failed: $($item.path)"}
     $changes+=@{path=$item.path;source=$source;after=$item.sha256;before=$(if(Test-Path -LiteralPath $target){Get-Sha $target}else{$null})}
+}
+if(!$SkipGlow){
+    foreach($file in $glowFiles){if(!$seen.ContainsKey($file)){throw "Incomplete badge glow package. Missing $file"}}
 }
 # Earlier development builds installed this obsolete override. Remove only a
 # known development copy; never remove an independently modified file.
@@ -46,7 +54,7 @@ foreach($item in $manifest.retired){
 }
 $newline=if($ini.Contains("`r`n")){"`r`n"}else{"`n"}
 $clean=[regex]::Replace($ini,'(?mi)^[ \t]*cpk\.root[ \t]*=[ \t]*"\.\\livecpk\\TouchlinePrologue2"[^\r\n]*(\r?\n|$)','')
-$clean=[regex]::Replace($clean,'(?mi)^[ \t]*lua\.module[ \t]*=[ \t]*"(?:\.\\)?(?:TouchlineMenuColors|TouchlineMLDashboard|MLMenuLayoutTrial|TouchlineClassicLauncher|TouchlineLauncher)\.lua"[^\r\n]*(\r?\n|$)','')
+$clean=[regex]::Replace($clean,'(?mi)^[ \t]*lua\.module[ \t]*=[ \t]*"(?:\.[\\/])?(?:TouchlineLight|TouchlineMenuColors|TouchlineMLDashboard|MLMenuLayoutTrial|TouchlineClassicLauncher|TouchlineLauncher)\.lua"[^\r\n]*(\r?\n|$)','')
 # All required assets now live in the Touchline root. Disable the former
 # fallback packs and duplicate palette runtime, keeping their files on disk.
 $legacyRoots='(?mi)^[ \t]*cpk\.root[ \t]*=[ \t]*"\.\\livecpk\\(?:MenuC1987|UIColors|TouchlinePrologue)"[^\r\n]*'
@@ -55,6 +63,11 @@ if(!$SkipPalette){$clean=[regex]::Replace($clean,'(?mi)^[ \t]*lua\.module[ \t]*=
 # The stock FL 2027 switcher writes green into four entries of this same
 # palette after startup. Keep the theme as the single owner of those colors.
 if(!$SkipPalette){$clean=[regex]::Replace($clean,'(?mi)^[ \t]*lua\.module[ \t]*=[ \t]*"switcher[\\/]SPcolor\.lua"[^\r\n]*','; Disabled by Touchline FL 2027 palette: $0')}
+if($SkipPalette){
+    # Only restore entries explicitly disabled by this installer or its 3.1 predecessor.
+    $clean=[regex]::Replace($clean,'(?mi)^; Disabled by Touchline standalone: (?=[ \t]*(?:lua\.module[ \t]*=[ \t]*"UIColors\.lua"|cpk\.root[ \t]*=[ \t]*"\.\\livecpk\\UIColors"))','')
+    $clean=[regex]::Replace($clean,'(?mi)^; Disabled by Touchline FL 2027 palette: (?=[ \t]*lua\.module[ \t]*=[ \t]*"switcher[\\/]SPcolor\.lua")','')
+}
 $section=[regex]::Match($clean,'(?mi)^[ \t]*\[sider\][^\r\n]*(?:\r?\n|$)')
 if(!$section.Success){throw 'Missing [sider] section in sider.ini.'}
 $bodyStart=$section.Index+$section.Length
@@ -68,12 +81,14 @@ $entries=@(
     'luajit.ext.enabled = 1'
     ('lua.module = "' + $careerModule + '"')
     if(!$SkipPalette){'lua.module = "TouchlineMenuColors.lua"'}
+    if(!$SkipGlow){'lua.module = "TouchlineLight.lua"'}
 ) -join $newline
 $prefix=if($section.Value -match '\n$'){''}else{$newline}
 $updated=$clean.Substring(0,$bodyStart)+$prefix+$entries+$newline+$body+$clean.Substring($bodyStart+$bodyLength)
 $backup=Get-ContainedPath $root ('TouchlineMenu-backups\'+(Get-Date -Format 'yyyyMMdd-HHmmss-fff'))
 try {
-    New-Item -ItemType Directory -Path $backup | Out-Null
+    if(Test-Path -LiteralPath $backup){throw 'Backup already exists. Retry in a moment.'}
+    [IO.Directory]::CreateDirectory($backup) | Out-Null
 } catch {
     $message = "Could not create the backup folder '$backup'. " +
         'Installation stopped before writing menu files or Sider settings. ' +
@@ -82,9 +97,10 @@ try {
     throw "$message $($_.Exception.Message)"
 }
 $newIni=Join-Path $backup 'sider.ini.installed'
+if($hasBom){$updated=$encoding.GetString($iniBytes,0,3)+$updated}
 [IO.File]::WriteAllBytes($newIni,$encoding.GetBytes($updated))
 $changes+=@{path='sider.ini';source=$newIni;after=(Get-Sha $newIni);before=(Get-Sha $iniPath)}
-$receipt=@{schema=1;version=$manifest.version;status='prepared';files=@($changes | ForEach-Object {@{path=$_.path;before=$_.before;after=$_.after}})}
+$receipt=@{schema=1;edition=$manifest.edition;language=$manifest.language;glow=(!$SkipGlow);palette=(!$SkipPalette);version=$manifest.version;status='prepared';files=@($changes | ForEach-Object {@{path=$_.path;before=$_.before;after=$_.after}})}
 $receiptPath=Join-Path $backup 'receipt.json'
 # Finish and verify every backup before installing or retiring any file.
 foreach($change in $changes){
@@ -109,4 +125,5 @@ try {
     throw
 }
 Write-Output "Installed Touchline Menu $($manifest.version). Restart Sider and Football Life."
+Write-Output "Badge glow enabled = $(!$SkipGlow). Touchline palette enabled = $(!$SkipPalette)."
 Write-Output "Backup: $backup"
