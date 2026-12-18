@@ -824,8 +824,8 @@
     },
     {
       "path": "modules/TouchlineLight.lua",
-      "size": 2497,
-      "sha256": "c26664982157bf9013315801a7ce99ba7f846d3fa32c916467213b99069d460d"
+      "size": 4983,
+      "sha256": "a09d9cbe4a494fa3c5bdd939ac2f58cfab3527f31009b7b275fecc016102a2bd"
     },
     {
       "path": "modules/TouchlineMenuColors.lua",

@@ -21,3 +21,4 @@ editions/classic/modules/TouchlineClassicLauncher.lua -text
 modules/TouchlineLight.lua -text
 editions/fl26/modules/*.lua -text
 editions/fl26/modules/*.lua whitespace=cr-at-eol
+patches/v3.2.0-menu-only/*/TouchlineLight.lua -text
