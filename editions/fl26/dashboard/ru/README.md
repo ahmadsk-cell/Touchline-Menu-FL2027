@@ -1,5 +1,7 @@
 # Touchline Menu 3.2.0 · Dashboard · Русский
 
+The pre-match lineup uses the Floodlights stadium background. FL26 shares this background with Favourite Players. This full download includes both the stadium and menu-only lighting updates.
+
 Badge lighting now runs on team selection and pre-match lineups. It stops before kickoff. This package includes the menu-only lighting patch.
 
 Dashboard adds rounded glass career cards, club colours and direct shortcuts. The Side Rail and custom career labels follow your download. Play Match includes time advancement, transfer deadline day and season transitions. The Mod Studio 0.5.0 compatibility changes are included.

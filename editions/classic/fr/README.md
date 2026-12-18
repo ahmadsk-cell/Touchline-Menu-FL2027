@@ -1,5 +1,7 @@
 # Touchline Menu 3.2.0 · Classic Atelier · Français
 
+The pre-match lineup uses the Floodlights stadium background. This full download includes both the stadium and menu-only lighting updates.
+
 Badge lighting now runs on team selection and pre-match lineups. It stops before kickoff. This package includes the menu-only lighting patch.
 
 Classic Atelier preserves native career navigation. The Side Rail follows your download. Career text follows the game. Manager’s Office includes Touchline. The BAL Prologue shortcut requires a supported English text table.

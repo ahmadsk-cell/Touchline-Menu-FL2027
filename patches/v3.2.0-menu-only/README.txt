@@ -1,24 +1,22 @@
-Touchline Menu v3.2.0 | Menu-only badge lighting patch
+Touchline Menu v3.2.0 | Floodlights and menu-only lighting update
 
-For existing v3.2.0 installs of Classic Atelier and Dashboard, all languages,
-SP Football Life 2026 and 2027. The refreshed full ZIPs include this fix.
-If you installed without badge glow, you can skip the patch.
+For existing v3.2.0 Classic Atelier and Dashboard installs in all languages.
+FL26 and FL27 use different background files. FL26 shares its pre-match
+background with Favourite Players. Other screens using those backgrounds may
+also show the stadium. The full downloads already include both updates.
 
-1. Close Football Life and Sider. Extract this entire ZIP to a new folder.
-2. Run Patch.cmd. Paste the full path to the game's SiderAddons folder.
-   The patch detects the game automatically. Repeat for a second installation.
-3. Keep the printed backup path. Restart Sider and Football Life normally.
+1. Close Football Life and Sider. Extract the entire ZIP to a fresh folder.
+2. Run Patch.cmd and paste the full path to SiderAddons when prompted.
+   Run once per game. Keep the backup folder path printed by the patch.
+3. Start the game normally and check the lineup screen before a career match.
 
-The patch replaces only modules\TouchlineLight.lua. The DLL, sider.ini,
-language, career files, other mods and menu layout are unchanged.
-Team selection and pre-match lineups keep the badge glow. During gameplay
-the lighting script skips the calls that inspect and render the game image.
+Run this update even if you applied the original menu-only lighting patch.
+Current files are skipped. The patch keeps lighting off if you disabled it.
+It leaves sider.ini, DLLs, saves, menu languages and career layouts untouched.
+With lighting enabled the renderer stops before kickoff.
 
-To undo this patch, close the game and Sider. Run Restore.cmd and provide
-the SiderAddons path and the backup folder printed during installation.
-Restore changes newest first. Restore this patch before uninstalling an
-older full menu install. Restore.cmd only reverses this lighting update.
-
-If the installer reports a modified or unrecognised file, preserve your
-changes and use the matching full ZIP from the v3.2.0 release.
-https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/tag/v3.2.0
+To undo, close the game and Sider, run Restore.cmd and paste the SiderAddons
+path and the backup path. Restore patches in reverse order before uninstalling
+the base menu. This utility also accepts original MenuOnlyLight backups.
+If a file is unexpected, preserve your edits and check your installed version
+before using a full package.

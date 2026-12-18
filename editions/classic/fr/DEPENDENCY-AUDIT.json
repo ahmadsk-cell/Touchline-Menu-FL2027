@@ -810,6 +810,11 @@
       "path": "movie/intro/FL2027.usm",
       "sha256": "7dcfb1becbd6220e4cc49028e45862a24cc424a8e6955de6bc1967076c2a771d",
       "source_pack": "TouchlinePrologue2"
+    },
+    {
+      "path": "common/menu/system/systemBg_tex/systemBgDefaultMenu.bin",
+      "sha256": "d6d9532191f2ddf2334cc2a8c7d97425d004acf1c52bf41d96d3504cff7d8c94",
+      "source_pack": "TouchlinePrologue2"
     }
   ],
   "source_release": "ahmadsk-cell/Touchline-Menu v1.1.6",

@@ -1,6 +1,8 @@
 # 3.2.0
 
-Badge lighting now runs during team selection and pre-match lineups and stops before kickoff. All 36 full packages include the fix. Existing v3.2.0 users with badge glow enabled can apply the [lighting patch](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-v3.2.0-Menu-Only-Lighting-Patch.zip) without reinstalling the menu.
+The Floodlights stadium replaces the pre-match grid. FL26 uses a background shared with Favourite Players. The same patch also updates installations with the earlier lighting fix and keeps disabled lighting off.
+
+Badge lighting now runs during team selection and pre-match lineups and stops before kickoff. All 36 full packages include the fix. Existing v3.2.0 users can apply the [combined stadium and lighting patch](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-v3.2.0-Menu-Only-Lighting-Patch.zip) without reinstalling the menu.
 
 Updated Kick-Off, controller selection, career entry screens, match setup, Game Plan, pause, statistics, settings and loading tips. The sharper Touchline logo appears on all seven main-menu scenes. Optional badge glow and UI colour controls are included. Master League and Become a Legend now highlight the selected top tab with gold text and a softly pulsing underline in both editions.
 

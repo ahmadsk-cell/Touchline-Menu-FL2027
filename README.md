@@ -1,10 +1,12 @@
 # Touchline Menu 3.2.0 for SP Football Life 2026 and 2027
 
-**Already using v3.2.0 with badge glow?** [Download the menu-only lighting patch](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-v3.2.0-Menu-Only-Lighting-Patch.zip) for FL26 and FL27, Classic Atelier and Dashboard, all nine languages. It keeps badge lighting on team selection and pre-match lineups and stops the lighting renderer before kickoff. This change addresses a possible source of gameplay hitching.
+**Already on v3.2.0?** [Download the combined stadium and lighting patch](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/download/v3.2.0/Touchline-Menu-v3.2.0-Menu-Only-Lighting-Patch.zip) for either game, both layouts and all nine languages. The filename stays the same. If you used the earlier lighting patch, download it again for the new Floodlights background.
 
-Close Football Life and Sider, extract the patch, run **Patch.cmd** and paste your **SiderAddons** path. Apply it once per game. It backs up and replaces only `modules/TouchlineLight.lua`. Keep the backup path for **Restore.cmd**. Skip the patch if glow is disabled or if you downloaded one of the refreshed full packages.
+Close Football Life and Sider, extract the ZIP to a fresh folder, run **Patch.cmd** and paste your **SiderAddons** path. Run once per game. The patch skips files that are already current and leaves disabled lighting off. Keep the backup path for **Restore.cmd**. Undo patches newest first before uninstalling the full menu.
 
-**New installation or upgrade from an earlier version?** Download one full ZIP from the table for your game. Choose your language and either Classic Atelier or Dashboard. Each full ZIP includes the lighting fix. Use these links instead of GitHub’s automatic source archives.
+**What changed?** Floodlights replaces the grid behind the pre-match lineups. FL27 was tested in-game. FL26 passed offline package and installation checks and uses a background shared with Favourite Players, so that screen may also show Floodlights. Badge lighting runs in team selection and pre-match lineups and stops before kickoff to address a possible source of gameplay hitching.
+
+**New installation or upgrade from an earlier version?** Download one full ZIP from the table for your game. Choose your language and either Classic Atelier or Dashboard. Each full ZIP includes both updates. Use these links instead of GitHub’s automatic source archives.
 
 The full ZIPs also include the previous Turkish and Indonesian punctuation corrections and **Player Menu → Prologue** in FL26 Classic. If you still need those updates, install the full ZIP.
 

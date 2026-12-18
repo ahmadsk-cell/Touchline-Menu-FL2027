@@ -861,6 +861,11 @@
       "path": "modules/TouchlineMenuColors.lua",
       "size": 18575,
       "sha256": "c52cb4dee75bbea056aedacad5eb209435f1a7ec34d98bc14941c3e7c702f868"
+    },
+    {
+      "path": "livecpk/TouchlinePrologue2/common/menu/system/systemBg_tex/systemBgDefaultMenu.bin",
+      "size": 2941948,
+      "sha256": "d6d9532191f2ddf2334cc2a8c7d97425d004acf1c52bf41d96d3504cff7d8c94"
     }
   ],
   "retired": [
