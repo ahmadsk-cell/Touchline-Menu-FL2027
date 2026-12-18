@@ -2,6 +2,8 @@
 
 **Download one ZIP** from the table for your game. Choose your language and either Classic Atelier or Dashboard. Each ZIP is a full installation. Use the links below instead of GitHub’s automatic source archives.
 
+**Updated v3.2.0 downloads** fix misplaced punctuation in Turkish and Indonesian on all seven main menu screens. FL26 Classic also adds **Player Menu → Prologue** in Become a Legend. Download your ZIP again and reinstall if either fix applies to you.
+
 - **Classic Atelier** keeps the original Master League and Become a Legend navigation with club-coloured panels.
 - **Dashboard** adds rounded glass cards, a match calendar, direct shortcuts and Play Match routing for advancing time, deadline day, season changes and fixtures.
 
@@ -73,7 +75,9 @@ If you need help, include the edition, language, game version, screen resolution
 
 ## Languages and compatibility
 
-Classic uses the game’s career text. Dashboard translates its custom career labels. FL26 Classic keeps the native BAL Player Menu. For the Prologue shortcut on FL26, choose Dashboard. FL27 Classic requires a supported English text table for that shortcut.
+Classic uses the game’s career text. Dashboard translates its custom career labels. Both FL26 editions support Prologue. Install the companion app separately with `Prologue.exe` in `SiderAddons/PrologueCompanion` and restart Sider and the game.
+
+FL26 Classic builds the Prologue label from your local FL26 language files. Reinstall Classic after updating FL26. Unrecognised game files or a missing app leave the original Player Menu in place. FL27 Classic still requires a supported English text table for that shortcut.
 
 The same ZIP supports 1080p and 4K. The 4K graphics checks used simulated frames. FL26 Classic was checked offline. The FL27 Classic and FL26 Dashboard previews were tested in-game.
 

@@ -494,8 +494,8 @@
     },
     {
       "path": "livecpk/TouchlinePrologue2/common/menu/general/topModeSelectDMM.bin",
-      "size": 20965109,
-      "sha256": "35a24500056b5293fa9e7e05c255066708e6a79d1ce0c42bad2c9fb48d527a79"
+      "size": 20986354,
+      "sha256": "6546d83c0053a60311fb748a46c417f295ce0a9240d5091f5d2190e16382b616"
     },
     {
       "path": "livecpk/TouchlinePrologue2/common/menu/general/topModeSelectDMMBg_0_tex.bin",
@@ -824,8 +824,8 @@
     },
     {
       "path": "modules/TouchlineClassicLauncher.lua",
-      "size": 12033,
-      "sha256": "77c6096d3478887e7fd323ecd283e0ca53d5df652e9f294076e90ac2390f0d48"
+      "size": 12898,
+      "sha256": "a02d8b708aa0fd293f0dda9e27d15f08d12ac93e08f6f351a65a7887a708a922"
     },
     {
       "path": "modules/TouchlineClassicML.bin",

@@ -1,5 +1,5 @@
 -- Adds the companion app shortcut to each career menu.
-local m = {version="0.1.3"}
+local m = {version="0.1.4"}
 local classic = true
 local k, user, shell, base
 local ready, apps = {}, {}
@@ -144,11 +144,29 @@ local function track_flow(ctx, filename)
     end
     return name
 end
--- FL26 keeps native BAL text and player menu entries.
+-- Never use a table from another update or another language.
+local strings={}
+local function load_tables(root)
+    for _,version in ipairs({"25263","25262c","25262b","25262a","25262","2526d","2526c","2526b","2526a"}) do
+        local f=io.open(root.."..\\download\\data_s"..version..".cpk","rb")
+        if f then
+            f:close()
+            for lang in ("ara bra chi eng fra ger gre ita jpn kor mex nld por rus spa swe tur zha"):gmatch("%a+") do
+                local path=root.."content\\touchline-menu\\fl26-"..version.."-"..lang..".str"
+                local handle=io.open(path,"rb")
+                if not handle then return false end
+                handle:close()
+                strings[lang.."\\string\\all.str"]=path
+            end
+            return true
+        end
+    end
+end
+
 function m.get_filepath(ctx, filename)
     local name=track_flow(ctx,filename)
     if name==visual_request and career then return classic_visual[career] end
-
+    if apps.bal then return strings[name] end
 end
 function m.make_key(ctx, filename)
     local path=m.get_filepath(ctx,filename)
@@ -237,7 +255,15 @@ function m.init(ctx)
         log("TOUCHLINE LAUNCHER missing "..name..".exe")
     end
     apps.ml=find_app("Touchline",{"TouchlineCompanion\\"})
-    apps.bal=nil
+    if classic then
+        apps.bal=find_app("Prologue",{"PrologueCompanion\\","Prologue\\","TouchlineCompanion\\",""})
+    else
+        apps.bal=apps.ml
+    end
+    if apps.bal and not load_tables(sider_dir) then
+        apps.bal=nil
+        log("CLASSIC Prologue label unavailable. Reinstall Classic for your FL26 update.")
+    end
     if not apps.ml and not apps.bal then return end
     if not mount_models() then apps={}; return end
     log("TOUCHLINE LAUNCHER initialized")
