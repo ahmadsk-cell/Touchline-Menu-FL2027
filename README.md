@@ -118,3 +118,9 @@ The same ZIP supports 1080p and 4K. The 4K graphics checks used simulated frames
 |---|---|
 | [![Personal preset](docs/images/v320-preset.png)](docs/images/v320-preset.png) | [![Loading tips](docs/images/v320-tips.png)](docs/images/v320-tips.png) |
 | Selection preview | Artwork preview with sample text |
+
+## License
+
+Touchline’s original contributions to this menu are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may use, modify and share them for noncommercial purposes under those terms. When sharing, include the license text or its official URL and retain the Required Notice in the license file.
+
+Game assets, fonts, third-party tools, code and trademarks remain subject to their owners’ terms. See [Credits](CREDITS.md) for attribution.
