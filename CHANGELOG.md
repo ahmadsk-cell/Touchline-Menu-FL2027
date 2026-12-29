@@ -1,3 +1,7 @@
+# 3.3.0 · Integration
+
+[Integration for FL26 and FL27](https://github.com/ahmadsk-cell/Touchline-Menu-FL2027/releases/tag/v3.3.0) adds a Master League dashboard with linked club pages, squad information, a controller-accessible in-game Touchline shortcut, and a Prologue dashboard for Become a Legend. Both career archives use club colours and crests. The full release covers 17 languages per game. [Download checksums](docs/v3.3.0/SHA256SUMS.txt)
+
 # 3.2.0
 
 The Floodlights stadium replaces the pre-match grid. FL26 uses a background shared with Favourite Players. The same patch also updates installations with the earlier lighting fix and keeps disabled lighting off.
