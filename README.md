@@ -41,8 +41,10 @@ For a new install, a different language or an older Integration version, choose 
 
 ## Full installation
 
+**Mixed versions or older Dashboard files?** If your Sider report lists a v3.2.0 Dashboard alongside Integration modules, skip the lightweight upgrade. Keep your backups and use the full package to install a matching set of menu files. If you also have a crash during match setup, try **Install-No-Glow.cmd** and compare the same fixture. This release does not establish the cause of those crashes.
+
 1. Install on a clean setup or over Integration v3.3.0 or v3.3.1. Restore any tests or lightweight upgrade first, newest first. Install Mod Studio worlds before Integration. Keep Lua and LiveCPK enabled and use one menu layout.
-2. For automatic sync, install [Touchline Companion](https://github.com/ahmadsk-cell/Touchline/releases/latest) 1.2.2 Patch 2 for this game. To show linked player careers, sync with [Prologue](https://github.com/ahmadsk-cell/Prologue/releases/latest) as well.
+2. For automatic sync, install [Touchline Companion 1.2.2](https://github.com/ahmadsk-cell/Touchline/releases/tag/v1.2.2) and apply [Patch 2](https://github.com/ahmadsk-cell/Touchline/releases/tag/v1.2.2-patch2) to the same game. Patch 2 is a separate download. Copy both folders as described on its release page. To show linked player careers, sync with [Prologue](https://github.com/ahmadsk-cell/Prologue/releases/latest) as well.
 3. Close Football Life, Sider and Touchline. Extract the full ZIP to a fresh local folder. Run **Install.cmd**, enter the **SiderAddons** path and keep the backup path. Alternative installers disable badge lighting, menu colors or both. Choose Y for PlayStation icons or Enter for Xbox.
 4. **Choose Y at the Companion update prompt to enable automatic Archive and Club sync.** Enter leaves your app unchanged. Older apps may require rerunning the installer for linked snapshots. Without an updated Companion, basic previews for unlinked saves are unavailable.
 5. Start the installed Companion and leave it running. Start the game through Sider. To revert a full installation, close the three programs and run **Uninstall.cmd** from the full ZIP with the matching backup path, newest first.
