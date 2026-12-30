@@ -41,9 +41,9 @@ Choose **one ZIP** for your game and language. Each download includes both caree
 
 1. Install on a clean setup or over Integration v3.3.0. If you used preview patches, restore their backups in reverse order first. Use the SiderAddons folder for the game you selected. Keep Sider, LiveCPK and Lua enabled. Install any Mod Studio world first. Install Integration last and keep only one menu layout active.
 2. For linked club pages and archive previews, install [Touchline](https://github.com/ahmadsk-cell/Touchline/releases/latest) and sync your Master League save before installing Integration. For player careers, sync in [Prologue](https://github.com/ahmadsk-cell/Prologue/releases/latest) too. These apps are separate downloads. Archive generation needs a linked Master League profile.
-3. Close Football Life, Sider and Touchline. Extract the entire ZIP to a fresh local folder. Run **Install.cmd**, paste your **SiderAddons** folder path and keep the backup path. Alternative installers let you turn off badge lighting, the menu palette or both.
+3. Close Football Life, Sider and Touchline. Extract the entire ZIP to a fresh local folder. Run **Install.cmd**, paste your **SiderAddons** folder path and keep the backup path. Alternative installers let you turn off badge lighting, the menu palette or both. Choose Y for PlayStation icons or press Enter for Xbox. If you have Touchline 1.2.2 Patch 2 installed, choose Y at the next prompt to enable automatic Club sync and the updated diagnostics. Enter keeps your current app.
 4. Check the verified career count. Local archive generation can take a few minutes and uses Microsoft Edge. Allow around 40 MB per linked profile, plus space for the menu and backups. Start the game normally through Sider.
-5. To rebuild archive previews after a save changes, sync again, close the game, Sider and Touchline, then rerun the installer. To roll back, run **Uninstall.cmd** with the same SiderAddons path and the matching backup. Restore the newest backup first.
+5. To rebuild archive previews after a save changes, sync again, close the game, Sider and Touchline, then rerun the installer. To roll back, close the game, Sider and Touchline and run **Uninstall.cmd** with the same SiderAddons path and the matching backup. Restore the newest backup first.
 
 ## Automatic Club updates
 
@@ -58,7 +58,7 @@ Once the in-game display is ready, select **Touchline** on the Master League das
 ## Compatibility and support
 
 - The main menu and career labels cover 17 languages. Some archive labels, live data, submenus and setup messages remain in English.
-- These packages target Football Life 2026 and 2027. PES 2021 Integration is separate. Live testing on FL26, Carabao and SoFrench Megapatch v1.2 is still needed.
+- These packages target Football Life 2026 and 2027. They do not support PES 2021. We tested Master League Load, Club navigation and friendly kit selection on FL27 in English. Live testing on FL26, Carabao and SoFrench Megapatch v1.2 is still needed.
 - If Master League still shows the original layout, open **Companion → Settings → Logs and diagnostics → Sider check** in the updated app. Back up sider.ini, check that one TouchlineMLDashboard.lua entry is active and disable TouchlineClassicLauncher.lua when using Integration. Restart Sider and the game.
 - If Load or team selection crashes, restore the last working backup before retrying. For a team selection issue, try Install-No-Glow.cmd. Please report any repeat crashes. A cause for the earlier reports has not been confirmed.
 - If Windows blocks setup, check the download against the listed checksum and extract the full archive into a local folder. On managed PCs, ask the administrator about unsigned scripts. Keep system security settings in place.
