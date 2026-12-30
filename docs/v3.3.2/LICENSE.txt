@@ -1,0 +1,164 @@
+TOUCHLINE PERSONAL USE AND MOD REUSE LICENCE
+Version 1.0
+
+Required Notice: Copyright 2026 ahmadsk-cell (https://github.com/ahmadsk-cell)
+
+You may play with Touchline and modify your own copy for personal,
+noncommercial use. You need my prior written permission to put my code
+in another mod or to share it with anyone else. If I approve a release,
+you must visibly credit Touchline both in the product and on its download
+pages. Giving credit alone does not give you permission.
+
+1. What this licence covers
+
+"I" and "me" mean the Touchline rights holder identified above. "You"
+means the person or organisation relying on this licence.
+
+"Touchline Code" means the copyrightable software that I own or have
+authority to license and that I provide under this licence. It includes
+source code, scripts, modules, libraries, compiled code and embedded
+instruction sequences, in whole or in part. The same conditions apply
+to the portions of that code retained or adapted in modified versions,
+including translations into another programming language.
+
+"Another project" includes another mod, companion app, plugin, game
+overlay, tool, library, fork offered to others or mod pack.
+
+This licence applies to copies expressly offered under it. It does not
+replace permissions already granted under an earlier licence or a separate
+agreement. Third-party material remains subject to its own terms. Where I
+modified another author's work, this licence covers only the contributions
+I have authority to license. You must obtain any other permissions needed.
+
+2. Personal use and private modifications
+
+I grant you a worldwide, royalty-free, non-exclusive right to install,
+run, study, back up and modify Touchline for your own private,
+noncommercial use. You may fix bugs, change the interface, translate
+your copy or adapt it to your own game setup. You may keep those changes
+private. You do not have to publish them or add a new credits screen
+to your personal copy.
+
+You may run independently made mods alongside Touchline. You may also
+share a link to my official release without copying or hosting its files.
+
+3. When you need written permission
+
+Before doing any of the following, you must obtain my written permission
+under section 4, even if no money changes hands.
+
+  a. Copy, port, adapt, embed or otherwise incorporate Touchline Code
+     into another project, including during private development.
+
+  b. Give anyone else a copy of Touchline Code, changed or unchanged.
+     This includes sharing a modified build with friends or testers,
+     publishing a fork, rehosting a release, bundling a module in an
+     installer, and distributing a patch that contains Touchline Code.
+
+  c. Use Touchline Code commercially, including selling it, charging
+     for access or including it in a paid product or paid membership.
+
+Changing names, branding, file formats or packaging does not remove
+these conditions. Permission to distribute a free version does not
+include permission for commercial use.
+
+This licence does not restrict independently written code that copies
+no protected Touchline expression, including independently developed
+compatibility tools. It makes no claim to ownership of ideas, facts,
+game addresses or functionality as such. It does not limit any right
+you have under applicable law independently of this licence.
+
+4. What counts as written permission
+
+Permission must be an affirmative written approval from me or my
+authorised representative. A signed document, email or verifiable
+message from an account I control can qualify. It must identify the
+recipient, the project, the Touchline Code covered and the permitted
+uses. Permission to develop does not by itself allow distribution.
+Commercial use must be expressly authorised.
+
+Approval is limited to its stated scope, including any versions,
+channels or time limits it specifies. It cannot be transferred or
+sublicensed unless expressly authorised. Silence, access to source
+code, an unanswered request and credit are not approval.
+
+5. Visible credit is a condition of permission
+
+For every authorised distribution of Touchline Code, on its own or in
+another project, you must provide both forms of credit below.
+The in-product requirement applies to each build supplied to another
+person, including test builds. The page requirement applies wherever
+you offer that build for download.
+
+Display this wording, replacing the bracketed instruction with an
+accurate list of the features or modules used.
+
+  Includes code from Touchline by ahmadsk-cell.
+  [Name the Touchline features or modules used.]
+  https://github.com/ahmadsk-cell
+
+You may translate the credit faithfully. Preserve the names Touchline
+and ahmadsk-cell and the full URL. Make the URL clickable where the
+platform supports links.
+
+  a. In the product. Put the credit on the main screen or on a clearly
+     labelled About or Credits screen accessible from the main menu
+     or settings. It must remain available during ordinary use. For a
+     mod without its own interface, agree with me in writing before
+     distribution on an equivalent visible location in the host game,
+     mod manager or launcher. Without an approved visible location,
+     you may not distribute that mod.
+
+  b. On download pages. Put the credit in the main visible description
+     of every download page, release post, repository release, storefront
+     listing or mirror you publish, control or authorise. Place it before
+     or next to the download link or button where the platform allows.
+     It must be visible before download without expanding a hidden section
+     or opening another document. Where a platform fixes the button at
+     the top, put the credit at the start of the visible description.
+
+Use readable text, normal contrast and a size at least as large as the
+surrounding body text. Keep the credit visible for as long as you offer
+the build. A source comment, README, licence file, changelog, installer
+screen or temporary splash screen alone cannot satisfy either requirement.
+
+A direct file transfer with no download page must include the same credit
+in a message visible to the recipient before transfer. This does not
+replace the in-product credit or excuse missing credit on an existing
+download page.
+
+6. Notices and downstream use
+
+Keep the copyright, licence and third-party notices in the files you
+reuse. Include a readable copy of this licence with every authorised
+distribution, including binary-only builds. Identify your changes and
+distinguish them from the original work. Do not present my work as your
+own or imply that I endorse your project.
+
+Recipients of an authorised copy receive the personal-use rights in
+section 2 directly from me for the included Touchline Code. They do not
+inherit your permission to reuse or redistribute it. You retain your
+rights in your own contributions.
+
+7. Limits and termination
+
+All rights not expressly granted are reserved. The permissions in this
+licence are conditional on compliance. If you breach a condition, your
+rights under this licence end automatically. Stop the unauthorised use
+and remove any unauthorised downloads you control. Contact me for written
+reinstatement before resuming. Termination does not cancel the independent
+rights of recipients who comply with this licence.
+
+8. Warranty and liability
+
+To the extent permitted by law, Touchline is provided as is, without
+warranties of any kind. To the extent permitted by law, I am not liable
+for loss or damage arising from its use, including loss of game saves
+or data. Nothing here excludes rights or liability that applicable law
+does not allow the parties to exclude.
+
+Permission requests
+
+Use a contact channel published by ahmadsk-cell on the official
+Touchline project or at https://github.com/ahmadsk-cell. Include the
+details listed in section 4 and your proposed credit locations.
